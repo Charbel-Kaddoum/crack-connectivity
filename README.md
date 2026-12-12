@@ -168,4 +168,4 @@ Please also cite the datasets you use (DeepCrack: Liu et al., *Neurocomputing* 2
 
 ## Acknowledgements
 
-Thanks to the authors of the public datasets and of the open-source methods used here. An AI assistant helped draft code, analysis scripts and documentation. All experiments were run, labelled and checked by the author.
+Thanks to the authors of the public datasets and of the open-source methods used here.

@@ -1,6 +1,6 @@
-# Connectivity Versus Separation in Thin-Crack Segmentation
+# Does Connectivity-Aware Training Keep Cracks Connected?
 
-**A controlled study from topology losses to foundation features, with sealed zero-shot tests and a human-labelled false-bridge audit**
+**A controlled study on DeepCrack with transfer and sealed tests**
 
 Charbel Kaddoum · Gina Cody School of Engineering and Computer Science, Concordia University, Montréal · COEN 6314 Applied Machine Learning, Fall 2026
 
@@ -156,16 +156,15 @@ Evaluation rules used everywhere:
 ```bibtex
 @techreport{kaddoum2026crackconnectivity,
   author      = {Kaddoum, Charbel},
-  title       = {Connectivity Versus Separation in Thin-Crack Segmentation: A Controlled Study from
-                 Topology Losses to Foundation Features, with Sealed Zero-Shot Tests and a
-                 Human-Labelled False-Bridge Audit},
+  title       = {Does Connectivity-Aware Training Keep Cracks Connected? A Controlled Study on
+                 DeepCrack with Transfer and Sealed Tests},
   institution = {Concordia University, COEN 6314 Applied Machine Learning},
   year        = {2026},
   url         = {https://github.com/Charbel-Kaddoum/crack-connectivity}
 }
 ```
 
-Please also cite the datasets you use (DeepCrack: Liu et al., *Neurocomputing* 2019; CRKWH100 / CrackLS315: Zou et al., *IEEE TIP* 2019; CFD: Shi et al., *IEEE T-ITS* 2016; CRACK500: Yang et al., *IEEE T-ITS* 2020; Özgenel 2019; LSU 2026). Cite the methods too: soft-clDice (Shit et al., CVPR 2021), Skeleton Recall (Kirchhoff et al., ECCV 2024), DINOv2 (Oquab et al., TMLR 2024).
+Please also cite the datasets you use (DeepCrack: Liu et al., *Neurocomputing* 2019; CRKWH100 / CrackLS315: Zou et al., *IEEE TIP* 2019; CFD: Shi et al., *IEEE T-ITS* 2016; CRACK500: Yang et al., *IEEE T-ITS* 2020; Özgenel 2019; Imran and Patrascu, LSU, Zenodo 2026). Cite the methods too: soft-clDice (Shit et al., CVPR 2021), Skeleton Recall (Kirchhoff et al., ECCV 2024), DINOv2 (Oquab et al., TMLR 2024).
 
 ## Acknowledgements
 

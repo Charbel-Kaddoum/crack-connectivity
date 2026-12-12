@@ -1,0 +1,13 @@
+# Environment used for the paper (Windows 11, Python 3.13.9, NVIDIA RTX 4060 Laptop, CUDA 12.8).
+# Only Python and PyTorch versions were recorded; the other packages were used at their then-current releases.
+# Install PyTorch first:
+#   pip install torch==2.9.1 torchvision --index-url https://download.pytorch.org/whl/cu128
+torch==2.9.1
+torchvision
+numpy
+scipy
+scikit-image
+pillow
+pandas
+matplotlib
+jupyter

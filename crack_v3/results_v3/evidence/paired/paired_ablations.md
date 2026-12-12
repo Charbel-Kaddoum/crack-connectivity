@@ -1,0 +1,25 @@
+| Test set | Comparison (B minus A) | Difference [95 % group-bootstrap CI] |
+|---|---|---|
+| DeepCrack test | v3 primary vs v2 baseline | Dice +8.78 [+4.90, +12.99] *<br>clDice +9.98 [+6.61, +13.97] *<br>merges/img +0.13 [+0.06, +0.20] *<br>fragmented/img -0.57 [-0.74, -0.39] *<br>missed/img -0.17 [-0.34, +0.00] |
+| DeepCrack test | 4-view test-time averaging | Dice +1.28 [+0.35, +2.79] *<br>clDice +1.16 [+0.12, +2.90] *<br>merges/img -0.01 [-0.03, +0.01]<br>fragmented/img -0.05 [-0.10, -0.00] *<br>missed/img -0.10 [-0.16, -0.05] * |
+| DeepCrack test | + Skeleton Recall loss (1 seed) | Dice +0.93 [-0.89, +3.34]<br>clDice +1.22 [-0.70, +4.02]<br>merges/img +0.07 [+0.02, +0.12] *<br>fragmented/img -0.23 [-0.36, -0.12] *<br>missed/img -0.12 [-0.21, -0.04] * |
+| DeepCrack test | + affinity head (1 seed) | Dice +0.66 [-0.11, +1.55]<br>clDice +0.57 [-0.17, +1.42]<br>merges/img +0.01 [-0.02, +0.04]<br>fragmented/img -0.02 [-0.10, +0.07]<br>missed/img -0.03 [-0.12, +0.07] |
+| DeepCrack test | + external pretraining (post hoc) | Dice +1.65 [+0.40, +3.13] *<br>clDice +1.42 [+0.34, +2.79] *<br>merges/img +0.02 [-0.01, +0.07]<br>fragmented/img +0.09 [+0.01, +0.18] *<br>missed/img -0.10 [-0.23, -0.01] * |
+| DeepCrack test | v2 soft-clDice vs v2 baseline | Dice +0.79 [+0.16, +1.41] *<br>clDice +1.74 [+0.93, +2.59] *<br>merges/img +0.03 [+0.01, +0.05] *<br>fragmented/img -0.25 [-0.36, -0.17] *<br>missed/img +0.08 [+0.01, +0.15] * |
+| DeepCrack test | v2 closing vs v2 baseline | Dice +0.11 [-0.04, +0.27]<br>clDice +0.35 [+0.11, +0.60] *<br>merges/img +0.06 [+0.03, +0.09] *<br>fragmented/img -0.24 [-0.33, -0.17] *<br>missed/img +0.01 [+0.00, +0.01] * |
+| CRKWH100 (fresh) | v3 primary vs v2 baseline | tol-F1 +44.63 [+39.54, +49.84] *<br>clDice +35.42 [+31.38, +39.58] *<br>strict Dice +21.81 [+19.10, +24.58] *<br>fragmented/img +0.71 [+0.43, +1.04] *<br>missed/img -0.66 [-0.97, -0.39] * |
+| CRKWH100 (fresh) | 4-view test-time averaging | tol-F1 +0.47 [-0.07, +1.00]<br>clDice +0.27 [-0.09, +0.62]<br>strict Dice +1.42 [+1.14, +1.70] *<br>fragmented/img +0.07 [+0.01, +0.12] *<br>missed/img +0.01 [-0.04, +0.06] |
+| CRKWH100 (fresh) | + Skeleton Recall loss (1 seed) | tol-F1 +5.58 [+3.37, +7.81] *<br>clDice +2.98 [+1.34, +4.67] *<br>strict Dice -2.06 [-3.17, -0.91] *<br>fragmented/img -0.05 [-0.25, +0.15]<br>missed/img -0.12 [-0.26, -0.01] * |
+| CRKWH100 (fresh) | + affinity head (1 seed) | tol-F1 +1.89 [+0.29, +3.65] *<br>clDice -0.09 [-1.35, +1.23]<br>strict Dice +1.35 [+0.79, +1.95] *<br>fragmented/img +0.02 [-0.12, +0.17]<br>missed/img +0.00 [-0.08, +0.08] |
+| CRKWH100 (fresh) | + external pretraining (post hoc) | tol-F1 -4.95 [-6.94, -3.13] *<br>clDice -3.99 [-5.33, -2.75] *<br>strict Dice -2.86 [-3.77, -2.02] *<br>fragmented/img -0.20 [-0.33, -0.09] *<br>missed/img +0.21 [+0.09, +0.36] * |
+| CRKWH100 (fresh) | v2 soft-clDice vs v2 baseline | tol-F1 +0.68 [-0.59, +2.03]<br>clDice +1.69 [+0.62, +2.83] *<br>strict Dice -0.06 [-0.68, +0.60]<br>fragmented/img -0.19 [-0.29, -0.10] *<br>missed/img +0.11 [+0.04, +0.18] * |
+| CRKWH100 (fresh) | v2 closing vs v2 baseline | tol-F1 -0.51 [-0.60, -0.42] *<br>clDice -0.27 [-0.38, -0.17] *<br>strict Dice -0.15 [-0.20, -0.10] *<br>fragmented/img -0.05 [-0.09, -0.02] *<br>missed/img +0.03 [+0.00, +0.06] * |
+| CrackLS315 (fresh) | v3 primary vs v2 baseline | tol-F1 +29.44 [+26.52, +32.48] *<br>clDice +21.58 [+19.37, +23.89] *<br>strict Dice +15.15 [+13.52, +16.84] *<br>fragmented/img +0.58 [+0.49, +0.67] *<br>missed/img -0.60 [-0.69, -0.51] * |
+| CrackLS315 (fresh) | 4-view test-time averaging | tol-F1 +1.74 [+1.25, +2.31] *<br>clDice +0.82 [+0.45, +1.25] *<br>strict Dice +1.22 [+0.92, +1.57] *<br>fragmented/img +0.07 [+0.04, +0.11] *<br>missed/img -0.09 [-0.13, -0.06] * |
+| CrackLS315 (fresh) | + Skeleton Recall loss (1 seed) | tol-F1 +4.07 [+3.18, +4.99] *<br>clDice +3.26 [+2.58, +3.98] *<br>strict Dice +0.50 [+0.03, +0.99] *<br>fragmented/img -0.05 [-0.10, +0.01]<br>missed/img -0.08 [-0.13, -0.03] * |
+| CrackLS315 (fresh) | + affinity head (1 seed) | tol-F1 +1.27 [+0.21, +2.33] *<br>clDice +0.38 [-0.36, +1.14]<br>strict Dice -0.09 [-0.67, +0.49]<br>fragmented/img +0.02 [-0.05, +0.08]<br>missed/img -0.04 [-0.12, +0.02] |
+| CrackLS315 (fresh) | + external pretraining (post hoc) | tol-F1 -6.63 [-7.86, -5.43] *<br>clDice -4.90 [-5.80, -4.03] *<br>strict Dice -3.56 [-4.29, -2.86] *<br>fragmented/img -0.23 [-0.28, -0.17] *<br>missed/img +0.33 [+0.27, +0.40] * |
+| CrackLS315 (fresh) | v2 soft-clDice vs v2 baseline | tol-F1 +0.40 [-0.13, +0.97]<br>clDice +0.87 [+0.45, +1.32] *<br>strict Dice +0.43 [+0.11, +0.77] *<br>fragmented/img -0.05 [-0.09, -0.01] *<br>missed/img +0.03 [-0.00, +0.07] |
+| CrackLS315 (fresh) | v2 closing vs v2 baseline | tol-F1 -0.33 [-0.39, -0.28] *<br>clDice -0.17 [-0.21, -0.14] *<br>strict Dice -0.14 [-0.17, -0.12] *<br>fragmented/img -0.03 [-0.05, -0.02] *<br>missed/img +0.02 [+0.01, +0.04] * |
+
+* = interval excludes 0. Per-image values averaged over seeds first. For counts (merges, fragmented, missed) a positive difference means MORE errors. 1-seed arms: the interval ignores seed noise.

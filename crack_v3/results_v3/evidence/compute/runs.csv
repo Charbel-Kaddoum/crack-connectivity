@@ -1,0 +1,18 @@
+family,run,arm,seed,mode,minutes,gpu,best_step,best_val_dice_050,budget,ckpt_mb
+v2,baseline_s42,baseline,42,deepcrack,6.3,NVIDIA GeForce RTX 4060 Laptop GPU,62,0.7935411858179208,80,0.5
+v2,baseline_s43,baseline,43,deepcrack,6.25,NVIDIA GeForce RTX 4060 Laptop GPU,40,0.8065302434355642,80,0.5
+v2,baseline_s44,baseline,44,deepcrack,6.21,NVIDIA GeForce RTX 4060 Laptop GPU,51,0.8010805722278883,80,0.5
+v2,cldice_w0.1_s42,cldice_w0.1,42,deepcrack,7.77,NVIDIA GeForce RTX 4060 Laptop GPU,44,0.8038552459202286,80,0.5
+v2,cldice_w0.2_s42,cldice_w0.2,42,deepcrack,7.75,NVIDIA GeForce RTX 4060 Laptop GPU,46,0.805862927619842,80,0.5
+v2,cldice_w0.5_s42,cldice_w0.5,42,deepcrack,7.76,NVIDIA GeForce RTX 4060 Laptop GPU,48,0.7983337344604294,80,0.5
+v2,cldice_w0.5_s43,cldice_w0.5,43,deepcrack,7.78,NVIDIA GeForce RTX 4060 Laptop GPU,60,0.8124197204317823,80,0.5
+v2,cldice_w0.5_s44,cldice_w0.5,44,deepcrack,7.82,NVIDIA GeForce RTX 4060 Laptop GPU,51,0.8113067656277231,80,0.5
+v3,ext_r34_s42,ext_r34,42,deepcrack,28.03,NVIDIA GeForce RTX 4060 Laptop GPU,1400,0.8568014609616748,4000,93.6
+v3,ext_r34_s43,ext_r34,43,deepcrack,28.23,NVIDIA GeForce RTX 4060 Laptop GPU,2000,0.8581444342495861,4000,93.6
+v3,ext_r34_s44,ext_r34,44,deepcrack,28.1,NVIDIA GeForce RTX 4060 Laptop GPU,4000,0.8563065534547438,4000,93.6
+v3,pretrain_r34,pretrain_r34,,pretrain,42.11,NVIDIA GeForce RTX 4060 Laptop GPU,5500,0.8181478479095796,6000,93.6
+v3,r34_s42,r34,42,deepcrack,28.34,NVIDIA GeForce RTX 4060 Laptop GPU,2600,0.8491696780244604,4000,93.6
+v3,r34_s43,r34,43,deepcrack,28.3,NVIDIA GeForce RTX 4060 Laptop GPU,2000,0.8507242186906702,4000,93.6
+v3,r34_s44,r34,44,deepcrack,27.89,NVIDIA GeForce RTX 4060 Laptop GPU,3600,0.8562933364271328,4000,93.6
+v3,r34_srec_aff_s42,r34_srec_aff,42,deepcrack,29.75,NVIDIA GeForce RTX 4060 Laptop GPU,2800,0.8484188111254116,4000,93.6
+v3,r34_srec_s42,r34_srec,42,deepcrack,28.06,NVIDIA GeForce RTX 4060 Laptop GPU,2600,0.8430669503748782,4000,93.6

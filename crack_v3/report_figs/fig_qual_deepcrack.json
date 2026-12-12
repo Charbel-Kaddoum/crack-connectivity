@@ -1,0 +1,29 @@
+[
+ {
+  "set": "test",
+  "image": "IMG_6469-3.jpg",
+  "rule": "largest gain, final vs baseline",
+  "Baseline U-Net": 10.5,
+  "ResNet-34 U-Net": 89.0,
+  "R34 + DINOv2": 91.5,
+  "Ensemble mix + AdaBN (v7 pick)": 90.1
+ },
+ {
+  "set": "test",
+  "image": "11296-10.jpg",
+  "rule": "median final-model image",
+  "Baseline U-Net": 78.8,
+  "ResNet-34 U-Net": 86.5,
+  "R34 + DINOv2": 87.0,
+  "Ensemble mix + AdaBN (v7 pick)": 88.1
+ },
+ {
+  "set": "test",
+  "image": "IMG24-2.jpg",
+  "rule": "worst final-model image",
+  "Baseline U-Net": 1.8,
+  "ResNet-34 U-Net": 32.1,
+  "R34 + DINOv2": 54.9,
+  "Ensemble mix + AdaBN (v7 pick)": 24.7
+ }
+]

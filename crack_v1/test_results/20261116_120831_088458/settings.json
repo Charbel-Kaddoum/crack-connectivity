@@ -1,0 +1,13 @@
+{
+  "runs": {
+    "Baseline": "baseline_20261116_113522_394469",
+    "Soft-clDice": "soft_cldice_20261116_114647_566803"
+  },
+  "threshold": 0.7,
+  "epoch": 29,
+  "closing": "OpenCV 3x3 ellipse",
+  "connectivity": 8,
+  "average": "equal weight per image; undefined ratios = 0",
+  "fragmentation": "reference component overlaps two or more separate prediction components",
+  "empty_reference_images": 0
+}

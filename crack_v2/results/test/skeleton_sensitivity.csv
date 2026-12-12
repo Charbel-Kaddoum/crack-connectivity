@@ -1,0 +1,10 @@
+method,seed,skeleton,cldice_pct,abs_length_error_pct
+Baseline,42,skeletonize,79.14,31.55
+Baseline,42,medial_axis,76.73,31.6
+Baseline,42,thin,79.1,32.62
+Closing 3x3 (matched FP),42,skeletonize,79.25,28.78
+Closing 3x3 (matched FP),42,medial_axis,76.9,31.14
+Closing 3x3 (matched FP),42,thin,79.23,29.51
+soft-clDice (matched FP),42,skeletonize,81.14,29.19
+soft-clDice (matched FP),42,medial_axis,78.76,32.28
+soft-clDice (matched FP),42,thin,81.12,29.75

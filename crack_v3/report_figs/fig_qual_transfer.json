@@ -1,0 +1,38 @@
+[
+ {
+  "set": "fresh_crkwh100",
+  "image": "crkwh100__1085.png",
+  "rule": "largest gain, DINOv2 vs R34",
+  "Baseline U-Net": 26.9,
+  "ResNet-34 U-Net": 0.0,
+  "R34 + DINOv2": 66.3,
+  "Ensemble mix + AdaBN (v7 pick)": 75.9
+ },
+ {
+  "set": "fresh_crkwh100",
+  "image": "crkwh100__1071.png",
+  "rule": "median final-model image",
+  "Baseline U-Net": 25.6,
+  "ResNet-34 U-Net": 80.8,
+  "R34 + DINOv2": 92.2,
+  "Ensemble mix + AdaBN (v7 pick)": 85.4
+ },
+ {
+  "set": "fresh_crackls315",
+  "image": "crackls315__0085-2.jpg",
+  "rule": "largest gain, DINOv2 vs R34",
+  "Baseline U-Net": 0.0,
+  "ResNet-34 U-Net": 3.3,
+  "R34 + DINOv2": 68.2,
+  "Ensemble mix + AdaBN (v7 pick)": 68.5
+ },
+ {
+  "set": "fresh_crackls315",
+  "image": "crackls315__0028-1.jpg",
+  "rule": "median final-model image",
+  "Baseline U-Net": 1.6,
+  "ResNet-34 U-Net": 45.0,
+  "R34 + DINOv2": 63.5,
+  "Ensemble mix + AdaBN (v7 pick)": 69.1
+ }
+]

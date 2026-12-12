@@ -1,0 +1,16 @@
+split_a,split_b,rank,image_a,image_b,similarity,rotate_b_ccw
+train,validation,1,train_img/11184-1.jpg,train_img/11121.jpg,0.7581,270
+train,validation,2,train_img/11184.jpg,train_img/11121.jpg,0.7211,270
+train,validation,3,train_img/IMG36-3.jpg,train_img/11189.jpg,0.7154,90
+train,validation,4,train_img/11166-1.jpg,train_img/11121.jpg,0.7103,270
+train,validation,5,train_img/IMG74.jpg,train_img/11152.jpg,0.7096,0
+train,test,1,train_img/11158.jpg,test_img/11216.jpg,0.9979,0
+train,test,2,train_img/11187-6.jpg,test_img/11236-6.jpg,0.8577,270
+train,test,3,train_img/11184-1.jpg,test_img/11240-12.jpg,0.828,180
+train,test,4,train_img/IMG74.jpg,test_img/11240-12.jpg,0.789,270
+train,test,5,train_img/11182-2.jpg,test_img/11240-11.jpg,0.7872,90
+validation,test,1,train_img/11152.jpg,test_img/11240-12.jpg,0.7208,270
+validation,test,2,train_img/11152.jpg,test_img/11240-9.jpg,0.7105,0
+validation,test,3,train_img/11121.jpg,test_img/11240-12.jpg,0.6991,270
+validation,test,4,train_img/11197-4.jpg,test_img/11248-3.jpg,0.673,270
+validation,test,5,train_img/11189.jpg,test_img/11240-12.jpg,0.6451,0

@@ -1,0 +1,7 @@
+{
+ "Baseline U-Net": 0.65,
+ "ResNet-34 U-Net": 0.149,
+ "R34 + Skeleton Recall": 0.3961,
+ "R34 + DINOv2": 0.0941,
+ "Ensemble mix + AdaBN (v7 pick)": 0.2745
+}

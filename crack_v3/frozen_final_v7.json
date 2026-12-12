@@ -1,0 +1,318 @@
+{
+ "frozen_at": "2026-12-11 11:09:23",
+ "selection": "rule: ens_mix_adabn 70.09 >= ens_r34 53.66 + 0.5",
+ "selection_table": [
+  {
+   "method": "r34",
+   "val_dice": 84.68,
+   "test_dice": 83.04,
+   "dev_tolf1": 52.69,
+   "in_pool": false,
+   "passes_guards": true
+  },
+  {
+   "method": "r34_dg",
+   "val_dice": 84.34,
+   "test_dice": 84.95,
+   "dev_tolf1": 49.76,
+   "in_pool": false,
+   "passes_guards": true
+  },
+  {
+   "method": "ens_r34",
+   "val_dice": 84.85,
+   "test_dice": 83.6,
+   "dev_tolf1": 53.66,
+   "in_pool": true,
+   "passes_guards": true
+  },
+  {
+   "method": "r34dino",
+   "val_dice": 85.11,
+   "test_dice": 85.78,
+   "dev_tolf1": 63.5,
+   "in_pool": true,
+   "passes_guards": true
+  },
+  {
+   "method": "cnxt",
+   "val_dice": 84.95,
+   "test_dice": 84.18,
+   "dev_tolf1": 53.51,
+   "in_pool": true,
+   "passes_guards": true
+  },
+  {
+   "method": "ens_r34dino",
+   "val_dice": 85.23,
+   "test_dice": 85.99,
+   "dev_tolf1": 63.95,
+   "in_pool": true,
+   "passes_guards": true
+  },
+  {
+   "method": "ens_cnxt",
+   "val_dice": 84.99,
+   "test_dice": 84.76,
+   "dev_tolf1": 55.31,
+   "in_pool": true,
+   "passes_guards": true
+  },
+  {
+   "method": "ens_r34x5",
+   "val_dice": 84.93,
+   "test_dice": 83.55,
+   "dev_tolf1": 53.09,
+   "in_pool": true,
+   "passes_guards": true
+  },
+  {
+   "method": "ens_mix",
+   "val_dice": 85.29,
+   "test_dice": 85.9,
+   "dev_tolf1": 60.06,
+   "in_pool": true,
+   "passes_guards": true
+  },
+  {
+   "method": "r34_adabn",
+   "val_dice": 82.06,
+   "test_dice": 81.42,
+   "dev_tolf1": 57.72,
+   "in_pool": false,
+   "passes_guards": false
+  },
+  {
+   "method": "r34dino_adabn",
+   "val_dice": 84.0,
+   "test_dice": 84.98,
+   "dev_tolf1": 56.39,
+   "in_pool": false,
+   "passes_guards": true
+  },
+  {
+   "method": "cnxt_adabn",
+   "val_dice": 84.7,
+   "test_dice": 83.92,
+   "dev_tolf1": 51.46,
+   "in_pool": false,
+   "passes_guards": true
+  },
+  {
+   "method": "ens_r34_adabn",
+   "val_dice": 83.27,
+   "test_dice": 82.73,
+   "dev_tolf1": 64.5,
+   "in_pool": true,
+   "passes_guards": false
+  },
+  {
+   "method": "ens_mix_adabn",
+   "val_dice": 84.92,
+   "test_dice": 85.76,
+   "dev_tolf1": 70.09,
+   "in_pool": true,
+   "passes_guards": true
+  },
+  {
+   "method": "hyst_ens_r34",
+   "val_dice": 84.93,
+   "test_dice": 83.61,
+   "dev_tolf1": 51.35,
+   "in_pool": true,
+   "passes_guards": true
+  },
+  {
+   "method": "hyst_ens_mix",
+   "val_dice": 85.32,
+   "test_dice": 85.92,
+   "dev_tolf1": 56.84,
+   "in_pool": true,
+   "passes_guards": true
+  },
+  {
+   "method": "mix_r34_srec025",
+   "val_dice": 84.96,
+   "test_dice": 84.14,
+   "dev_tolf1": 52.73,
+   "in_pool": false,
+   "passes_guards": true
+  }
+ ],
+ "sealed_index": "ext_sealed_v7\\index.json",
+ "sealed_index_sha256": "93d0b283c5d08754f2634c8c51d677bc79a5d4834107376073d1efce264b2ce9",
+ "models": [
+  {
+   "label": "ResNet-34 U-Net (v3 primary)",
+   "prefix": "r34",
+   "threshold": 0.149,
+   "val_fp_rate": 0.008275017884594492,
+   "val_dice": 84.676,
+   "test_dice": 83.036,
+   "dev_tolf1": 52.688,
+   "variants": {
+    "42": {
+     "op": "model",
+     "run": "r34_s42",
+     "adabn": false
+    },
+    "43": {
+     "op": "model",
+     "run": "r34_s43",
+     "adabn": false
+    },
+    "44": {
+     "op": "model",
+     "run": "r34_s44",
+     "adabn": false
+    }
+   },
+   "checkpoints": {
+    "r34_s42": "db7c529145322763fa8ef702cffb0ea96a1ae9ea7613c6e2dcb28d897cd8c969",
+    "r34_s43": "fa0a803d352b15fb2ad2673e7a0e1d6c87bd4bdde8084fae37487d7ae8479bb3",
+    "r34_s44": "da451e6ff9d82b68d5d5cb43aae6229566edc4934aeafc18efaf4ef5578e0b26"
+   }
+  },
+  {
+   "label": "Ensemble R34 (v6 pick)",
+   "prefix": "ens_r34",
+   "threshold": 0.1686,
+   "val_fp_rate": 0.00838286435327726,
+   "val_dice": 84.851,
+   "test_dice": 83.598,
+   "dev_tolf1": 53.663,
+   "variants": {
+    "ens": {
+     "op": "mean",
+     "members": [
+      {
+       "op": "model",
+       "run": "r34_s42",
+       "adabn": false
+      },
+      {
+       "op": "model",
+       "run": "r34_s43",
+       "adabn": false
+      },
+      {
+       "op": "model",
+       "run": "r34_s44",
+       "adabn": false
+      }
+     ],
+     "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+     ]
+    }
+   },
+   "checkpoints": {
+    "r34_s42": "db7c529145322763fa8ef702cffb0ea96a1ae9ea7613c6e2dcb28d897cd8c969",
+    "r34_s43": "fa0a803d352b15fb2ad2673e7a0e1d6c87bd4bdde8084fae37487d7ae8479bb3",
+    "r34_s44": "da451e6ff9d82b68d5d5cb43aae6229566edc4934aeafc18efaf4ef5578e0b26"
+   }
+  },
+  {
+   "label": "v7 pick",
+   "prefix": "ens_mix_adabn",
+   "threshold": 0.2745,
+   "val_fp_rate": 0.008287052254490423,
+   "val_dice": 84.917,
+   "test_dice": 85.762,
+   "dev_tolf1": 70.089,
+   "variants": {
+    "ens": {
+     "op": "mean",
+     "members": [
+      {
+       "op": "model",
+       "run": "r34_s42",
+       "adabn": true
+      },
+      {
+       "op": "model",
+       "run": "r34_s43",
+       "adabn": true
+      },
+      {
+       "op": "model",
+       "run": "r34_s44",
+       "adabn": true
+      },
+      {
+       "op": "model",
+       "run": "r34dino_s42",
+       "adabn": true
+      },
+      {
+       "op": "model",
+       "run": "r34dino_s43",
+       "adabn": true
+      },
+      {
+       "op": "model",
+       "run": "r34dino_s44",
+       "adabn": true
+      },
+      {
+       "op": "model",
+       "run": "cnxt_s42",
+       "adabn": true
+      },
+      {
+       "op": "model",
+       "run": "cnxt_s43",
+       "adabn": true
+      },
+      {
+       "op": "model",
+       "run": "cnxt_s44",
+       "adabn": true
+      }
+     ],
+     "weights": [
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111
+     ]
+    }
+   },
+   "checkpoints": {
+    "cnxt_s42": "3fab04f076a6dbda9125bf9fc934a40c17ef4b67c7a3e99e7d65fd923913a240",
+    "cnxt_s43": "706766c88ceda58053ee51d6efc26631c4ef21247caa87ed354da60712a42827",
+    "cnxt_s44": "53686c56bcc4eac4fd21ddc4c7ea8e49ba1035409b7aaaf937074d245c5999ba",
+    "r34_s42": "db7c529145322763fa8ef702cffb0ea96a1ae9ea7613c6e2dcb28d897cd8c969",
+    "r34_s43": "fa0a803d352b15fb2ad2673e7a0e1d6c87bd4bdde8084fae37487d7ae8479bb3",
+    "r34_s44": "da451e6ff9d82b68d5d5cb43aae6229566edc4934aeafc18efaf4ef5578e0b26",
+    "r34dino_s42": "cc3f376f951a8eb41d682cb9d2001383422b8a9695040da305deaca77d579a95",
+    "r34dino_s43": "e628c92afccdbe507f21f438650c9d925c6b5d1bf89dd79f101be5c530e23db1",
+    "r34dino_s44": "cec792a628143220ddb7f3068dbe8d37ad6a5e9a281bea785c8642dd2d5ab478"
+   }
+  }
+ ],
+ "protocol": {
+  "views": "4-view (none, h, v, hv) at the sealed images' stored size",
+  "threshold": "each model's DeepCrack-validation threshold at the v2 Baseline FP rate (zero-shot)",
+  "adabn": "AdaBN models re-estimate BatchNorm statistics on the sealed photos of each dataset (no labels)",
+  "metrics": [
+   "tol-F1 (2 px)",
+   "skeleton tol-F1",
+   "clDice",
+   "strict Dice",
+   "AP"
+  ],
+  "primary": "tol-F1 (2 px), mean over images",
+  "subsets": "LSU iPhone also reported separately for 3 ft and 5 ft capture heights",
+  "seeds": "seed models: each seed scored, mean \u00b1 sd; ensembles: one map",
+  "paired": "per-image tol-F1, each model minus plain R34 (and v7 pick minus ens_r34), 95% group bootstrap",
+  "once": "score_sealed_v7.py runs once; every number is reported"
+ }
+}

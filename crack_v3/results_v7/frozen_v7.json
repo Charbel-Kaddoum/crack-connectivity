@@ -1,0 +1,261 @@
+{
+ "frozen_at": "2026-12-11 09:27:39",
+ "reference_fp_rate": 0.008266124352995575,
+ "rule": "Score the v7 runs on the DEVELOPMENT sets (CPU, ~1-1.5 h; add --no-ods to skip the slow oracle columns).\nRun from inside crack_v3 (needs score_v4.py, metrics_x.py from v4).\n\n    python score_v7.py --data D --manifest M\n\nSame protocol as v4-v6: 4-view maps; each method's threshold is matched on DeepCrack VALIDATION to the\nv2 Baseline FP rate and frozen in results_v7/frozen_v7.json before any test or transfer-dev map is read.\nEnsembles, AdaBN and hysteresis variants get their own matched threshold from their own validation maps\n(AdaBN validation maps use statistics from the validation photos themselves).\nDeepCrack test, CRKWH100 and CrackLS315 are DEVELOPMENT sets. The untouched test is ext_sealed_v7/.\n\n",
+ "methods": [
+  {
+   "name": "ResNet-34 U-Net",
+   "family": "v3",
+   "runs": [
+    "r34_s42",
+    "r34_s43",
+    "r34_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.149,
+   "kernel": 0,
+   "val_fp_rate": 0.008275017884594492,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + DG augmentation",
+   "family": "v3",
+   "runs": [
+    "r34_dg_s42",
+    "r34_dg_s43",
+    "r34_dg_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.2235,
+   "kernel": 0,
+   "val_fp_rate": 0.008293962098743857,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble R34 (3 seeds)",
+   "family": "v3",
+   "runs": [
+    "ens_r34_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.1686,
+   "kernel": 0,
+   "val_fp_rate": 0.00838286435327726,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + DINOv2 (frozen)",
+   "family": "v3",
+   "runs": [
+    "r34dino_s42",
+    "r34dino_s43",
+    "r34dino_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.0941,
+   "kernel": 0,
+   "val_fp_rate": 0.008284539583852812,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "ConvNeXt-T U-Net",
+   "family": "v3",
+   "runs": [
+    "cnxt_s42",
+    "cnxt_s43",
+    "cnxt_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.0706,
+   "kernel": 0,
+   "val_fp_rate": 0.00822122689607614,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble R34 + DINOv2",
+   "family": "v3",
+   "runs": [
+    "ens_r34dino_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.1216,
+   "kernel": 0,
+   "val_fp_rate": 0.008205919442060162,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble ConvNeXt-T",
+   "family": "v3",
+   "runs": [
+    "ens_cnxt_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.1255,
+   "kernel": 0,
+   "val_fp_rate": 0.00825570999443179,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble R34 (5 seeds)",
+   "family": "v3",
+   "runs": [
+    "ens_r34x5_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.1804,
+   "kernel": 0,
+   "val_fp_rate": 0.008223574259434962,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble mix (R34, R34+DINOv2, ConvNeXt)",
+   "family": "v3",
+   "runs": [
+    "ens_mix_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.1647,
+   "kernel": 0,
+   "val_fp_rate": 0.008317700223978139,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + AdaBN",
+   "family": "v3",
+   "runs": [
+    "r34_adabn_s42",
+    "r34_adabn_s43",
+    "r34_adabn_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.3765,
+   "kernel": 0,
+   "val_fp_rate": 0.00826248759286219,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + DINOv2 + AdaBN",
+   "family": "v3",
+   "runs": [
+    "r34dino_adabn_s42",
+    "r34dino_adabn_s43",
+    "r34dino_adabn_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.1412,
+   "kernel": 0,
+   "val_fp_rate": 0.008247477691948035,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "ConvNeXt-T + AdaBN",
+   "family": "v3",
+   "runs": [
+    "cnxt_adabn_s42",
+    "cnxt_adabn_s43",
+    "cnxt_adabn_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.1922,
+   "kernel": 0,
+   "val_fp_rate": 0.008235509444963618,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble R34 + AdaBN",
+   "family": "v3",
+   "runs": [
+    "ens_r34_adabn_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.3608,
+   "kernel": 0,
+   "val_fp_rate": 0.008236071489711507,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble mix + AdaBN",
+   "family": "v3",
+   "runs": [
+    "ens_mix_adabn_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.2745,
+   "kernel": 0,
+   "val_fp_rate": 0.008287052254490423,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble R34 + hysteresis",
+   "family": "v3",
+   "runs": [
+    "hyst_ens_r34_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.3294,
+   "kernel": 0,
+   "val_fp_rate": 0.00828744899195952,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble mix + hysteresis",
+   "family": "v3",
+   "runs": [
+    "hyst_ens_mix_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.3216,
+   "kernel": 0,
+   "val_fp_rate": 0.008261264318999142,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Blend ens R34 / ens SRec 0.25",
+   "family": "v3",
+   "runs": [
+    "mix_r34_srec025_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.2039,
+   "kernel": 0,
+   "val_fp_rate": 0.00832920561058194,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Baseline U-Net",
+   "family": "v2",
+   "runs": [
+    "baseline_s42",
+    "baseline_s43",
+    "baseline_s44"
+   ],
+   "view": "",
+   "threshold": 0.65,
+   "kernel": 0
+  },
+  {
+   "name": "Baseline + closing 7x7",
+   "family": "v2",
+   "runs": [
+    "baseline_s42",
+    "baseline_s43",
+    "baseline_s44"
+   ],
+   "view": "",
+   "threshold": 0.71,
+   "kernel": 7
+  },
+  {
+   "name": "Baseline + soft-clDice",
+   "family": "v2",
+   "runs": [
+    "cldice_w0.5_s42",
+    "cldice_w0.5_s43",
+    "cldice_w0.5_s44"
+   ],
+   "view": "",
+   "threshold": 0.5,
+   "kernel": 0
+  }
+ ]
+}

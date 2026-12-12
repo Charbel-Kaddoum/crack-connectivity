@@ -1,0 +1,169 @@
+{
+ "frozen_at": "2026-12-09 22:42:15",
+ "reference_fp_rate": 0.008266124352995575,
+ "rule": "Score the v5 runs. Run from inside crack_v3 (needs score_v4.py, metrics_x.py from crack_v4.zip).\n\n    set PYTHONUTF8=1   (the notebook cell does this)\n    python score_v5.py --data D --manifest M\n\nSame protocol as score_v4.py (written down before scoring): every v3-family arm is 4-view, pooled over its\nseeds, threshold matched on DeepCrack VALIDATION to the v2 Baseline FP rate and frozen in\nresults_v5/frozen_v5.json before any test or fresh map is read. Multi-scale arms (<arm>_ms) are scored the\nsame way, with the threshold matched on their own multi-scale validation maps. All v5 arms are post-hoc\nfollow-ups (the test and fresh sets were seen before).\n\n",
+ "methods": [
+  {
+   "name": "ResNet-34 U-Net",
+   "family": "v3",
+   "runs": [
+    "r34_s42",
+    "r34_s43",
+    "r34_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.149,
+   "kernel": 0,
+   "val_fp_rate": 0.008275017884594492,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "+ Skeleton Recall",
+   "family": "v3",
+   "runs": [
+    "r34_srec_s42",
+    "r34_srec_s43",
+    "r34_srec_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.3961,
+   "kernel": 0,
+   "val_fp_rate": 0.00825690020683908,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + multi-scale TTA",
+   "family": "v3",
+   "runs": [
+    "r34_ms_s42",
+    "r34_ms_s43",
+    "r34_ms_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.2392,
+   "kernel": 0,
+   "val_fp_rate": 0.008277993415612717,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + DG augmentation",
+   "family": "v3",
+   "runs": [
+    "r34_dg_s42",
+    "r34_dg_s43",
+    "r34_dg_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.2235,
+   "kernel": 0,
+   "val_fp_rate": 0.008293962098743857,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + DG aug + EMA",
+   "family": "v3",
+   "runs": [
+    "r34_dg_ema_s42",
+    "r34_dg_ema_s43",
+    "r34_dg_ema_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.2863,
+   "kernel": 0,
+   "val_fp_rate": 0.008233988617998749,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + DG aug + EMA + multi-scale",
+   "family": "v3",
+   "runs": [
+    "r34_dg_ema_ms_s42",
+    "r34_dg_ema_ms_s43",
+    "r34_dg_ema_ms_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.4314,
+   "kernel": 0,
+   "val_fp_rate": 0.008262785145964013,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R50 + DG aug + EMA",
+   "family": "v3",
+   "runs": [
+    "r50_dg_ema_s42",
+    "r50_dg_ema_s43",
+    "r50_dg_ema_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.2431,
+   "kernel": 0,
+   "val_fp_rate": 0.008286655517021327,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R50 + DG aug + EMA + multi-scale",
+   "family": "v3",
+   "runs": [
+    "r50_dg_ema_ms_s42",
+    "r50_dg_ema_ms_s43",
+    "r50_dg_ema_ms_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.3529,
+   "kernel": 0,
+   "val_fp_rate": 0.008304310334396126,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + DG aug + multi-scale",
+   "family": "v3",
+   "runs": [
+    "r34_dg_ms_s42",
+    "r34_dg_ms_s43",
+    "r34_dg_ms_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.3137,
+   "kernel": 0,
+   "val_fp_rate": 0.008310988748459253,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Baseline U-Net",
+   "family": "v2",
+   "runs": [
+    "baseline_s42",
+    "baseline_s43",
+    "baseline_s44"
+   ],
+   "view": "",
+   "threshold": 0.65,
+   "kernel": 0
+  },
+  {
+   "name": "Baseline + closing 7x7",
+   "family": "v2",
+   "runs": [
+    "baseline_s42",
+    "baseline_s43",
+    "baseline_s44"
+   ],
+   "view": "",
+   "threshold": 0.71,
+   "kernel": 7
+  },
+  {
+   "name": "Baseline + soft-clDice",
+   "family": "v2",
+   "runs": [
+    "cldice_w0.5_s42",
+    "cldice_w0.5_s43",
+    "cldice_w0.5_s44"
+   ],
+   "view": "",
+   "threshold": 0.5,
+   "kernel": 0
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "frozen_at": "2026-12-10 16:17:23",
+ "selection": "rule",
+ "selection_table": [
+  {
+   "method": "r34",
+   "val_dice": 84.68,
+   "dev_tolf1": 52.69,
+   "candidate": false,
+   "passes_guard": true
+  },
+  {
+   "method": "r34_dg",
+   "val_dice": 84.34,
+   "dev_tolf1": 49.76,
+   "candidate": false,
+   "passes_guard": true
+  },
+  {
+   "method": "r34_srec",
+   "val_dice": 84.61,
+   "dev_tolf1": 51.41,
+   "candidate": false,
+   "passes_guard": true
+  },
+  {
+   "method": "ens_r34",
+   "val_dice": 84.85,
+   "dev_tolf1": 53.66,
+   "candidate": true,
+   "passes_guard": true
+  },
+  {
+   "method": "ens_r34_dg",
+   "val_dice": 84.49,
+   "dev_tolf1": 51.8,
+   "candidate": false,
+   "passes_guard": true
+  },
+  {
+   "method": "blend_a075",
+   "val_dice": 84.88,
+   "dev_tolf1": 53.32,
+   "candidate": true,
+   "passes_guard": true
+  },
+  {
+   "method": "blend_a050",
+   "val_dice": 84.78,
+   "dev_tolf1": 52.83,
+   "candidate": false,
+   "passes_guard": true
+  },
+  {
+   "method": "blend_a025",
+   "val_dice": 84.65,
+   "dev_tolf1": 52.21,
+   "candidate": false,
+   "passes_guard": true
+  },
+  {
+   "method": "r34_hard",
+   "val_dice": 84.77,
+   "dev_tolf1": 50.48,
+   "candidate": true,
+   "passes_guard": true
+  },
+  {
+   "method": "r34_srec025",
+   "val_dice": 84.75,
+   "dev_tolf1": 50.89,
+   "candidate": true,
+   "passes_guard": true
+  },
+  {
+   "method": "ens_r34_hard",
+   "val_dice": 84.92,
+   "dev_tolf1": 51.66,
+   "candidate": true,
+   "passes_guard": true
+  },
+  {
+   "method": "ens_r34_srec025",
+   "val_dice": 84.99,
+   "dev_tolf1": 51.49,
+   "candidate": true,
+   "passes_guard": true
+  }
+ ],
+ "sealed_index": "ext_sealed\\index.json",
+ "sealed_index_sha256": "2240cba5709a02d4b3fc9ae0b4f4683e7aec909a2118f7112dec0ed24f343aa3",
+ "models": [
+  {
+   "label": "ResNet-34 U-Net (v3 primary)",
+   "prefix": "r34",
+   "threshold": 0.149,
+   "val_fp_rate": 0.008275017884594492,
+   "val_dice": 84.676,
+   "dev_tolf1": 52.688,
+   "kind": "seeds",
+   "runs": [
+    "r34_s42",
+    "r34_s43",
+    "r34_s44"
+   ],
+   "checkpoints": {
+    "r34_s42": "db7c529145322763fa8ef702cffb0ea96a1ae9ea7613c6e2dcb28d897cd8c969",
+    "r34_s43": "fa0a803d352b15fb2ad2673e7a0e1d6c87bd4bdde8084fae37487d7ae8479bb3",
+    "r34_s44": "da451e6ff9d82b68d5d5cb43aae6229566edc4934aeafc18efaf4ef5578e0b26"
+   }
+  },
+  {
+   "label": "R34 + DG augmentation",
+   "prefix": "r34_dg",
+   "threshold": 0.2235,
+   "val_fp_rate": 0.008293962098743857,
+   "val_dice": 84.34,
+   "dev_tolf1": 49.758,
+   "kind": "seeds",
+   "runs": [
+    "r34_dg_s42",
+    "r34_dg_s43",
+    "r34_dg_s44"
+   ],
+   "checkpoints": {
+    "r34_dg_s42": "3635df05b19ec5e4a1b70253a54e0bc2c9a816db344f451f374046474533282d",
+    "r34_dg_s43": "57c6a865434a80773792ba3c291e89a4100071c354484937d4bc4ad71c67c6a4",
+    "r34_dg_s44": "fcc9009768dd4abbcaf123012f4cce3d56e7d24089c9525084e1635710fce24b"
+   }
+  },
+  {
+   "label": "v6 candidate",
+   "prefix": "ens_r34",
+   "threshold": 0.1686,
+   "val_fp_rate": 0.00838286435327726,
+   "val_dice": 84.851,
+   "dev_tolf1": 53.663,
+   "kind": "ensemble",
+   "members": {
+    "r34_s42": 0.333333,
+    "r34_s43": 0.333333,
+    "r34_s44": 0.333333
+   },
+   "checkpoints": {
+    "r34_s42": "db7c529145322763fa8ef702cffb0ea96a1ae9ea7613c6e2dcb28d897cd8c969",
+    "r34_s43": "fa0a803d352b15fb2ad2673e7a0e1d6c87bd4bdde8084fae37487d7ae8479bb3",
+    "r34_s44": "da451e6ff9d82b68d5d5cb43aae6229566edc4934aeafc18efaf4ef5578e0b26"
+   }
+  }
+ ],
+ "protocol": {
+  "views": "4-view (none, h, v, hv) at the sealed images' stored size",
+  "threshold": "each model's DeepCrack-validation threshold at the v2 Baseline FP rate (zero-shot)",
+  "metrics": [
+   "tol-F1 (2 px)",
+   "skeleton tol-F1",
+   "clDice",
+   "strict Dice",
+   "AP"
+  ],
+  "primary": "tol-F1 (2 px), mean over images",
+  "stone331": "pixels outside the stone-area mask are ignored",
+  "seeds": "seed models: each seed scored, mean \u00b1 sd; ensembles: one map",
+  "paired": "per-image tol-F1, each model minus plain R34, 95% bootstrap over images",
+  "once": "score_sealed.py runs once; every number is reported"
+ }
+}

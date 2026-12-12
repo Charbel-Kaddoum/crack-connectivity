@@ -1,0 +1,4 @@
+image_a,image_b,decision,reason
+train_img/11152.jpg,test_img/11194.jpg,retain,Different crack shapes; localized matches may reflect the shared watermark.
+train_img/11148.jpg,train_img/11189-1.jpg,retain,Low spatial coverage and no convincing corresponding pavement landmarks.
+train_img/11181.jpg,train_img/11197-3.jpg,retain,Low spatial coverage and different visible crack patterns.

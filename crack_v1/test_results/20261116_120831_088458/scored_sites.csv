@@ -1,0 +1,43 @@
+image,group,kind,method,anchor_a_detected,anchor_b_detected,outcome
+test_img/11125-1.jpg,11125,continuity,Baseline,True,True,broken
+test_img/11125-1.jpg,11125,continuity,Closing 3x3,True,True,broken
+test_img/11125-1.jpg,11125,continuity,Soft-clDice,True,True,broken
+test_img/11125-1.jpg,11125,false_bridge,Baseline,False,True,endpoint_miss
+test_img/11125-1.jpg,11125,false_bridge,Closing 3x3,False,True,endpoint_miss
+test_img/11125-1.jpg,11125,false_bridge,Soft-clDice,False,True,endpoint_miss
+test_img/11174.jpg,11174,continuity,Baseline,True,True,continuous
+test_img/11174.jpg,11174,continuity,Closing 3x3,True,True,continuous
+test_img/11174.jpg,11174,continuity,Soft-clDice,True,True,continuous
+test_img/11194.jpg,11194,continuity,Baseline,True,True,continuous
+test_img/11194.jpg,11194,continuity,Closing 3x3,True,True,continuous
+test_img/11194.jpg,11194,continuity,Soft-clDice,True,True,continuous
+test_img/11215-3.jpg,11215,continuity,Baseline,True,True,continuous
+test_img/11215-3.jpg,11215,continuity,Closing 3x3,True,True,continuous
+test_img/11215-3.jpg,11215,continuity,Soft-clDice,True,True,continuous
+test_img/11231-4.jpg,11231,continuity,Baseline,False,True,endpoint_miss
+test_img/11231-4.jpg,11231,continuity,Closing 3x3,False,True,endpoint_miss
+test_img/11231-4.jpg,11231,continuity,Soft-clDice,False,False,endpoint_miss
+test_img/11236-2.jpg,11236,continuity,Baseline,True,True,broken
+test_img/11236-2.jpg,11236,continuity,Closing 3x3,True,True,broken
+test_img/11236-2.jpg,11236,continuity,Soft-clDice,True,True,continuous
+test_img/11240-10.jpg,11240,continuity,Baseline,True,True,continuous
+test_img/11240-10.jpg,11240,continuity,Closing 3x3,True,True,continuous
+test_img/11240-10.jpg,11240,continuity,Soft-clDice,True,True,continuous
+test_img/11240-10.jpg,11240,false_bridge,Baseline,False,False,endpoint_miss
+test_img/11240-10.jpg,11240,false_bridge,Closing 3x3,False,False,endpoint_miss
+test_img/11240-10.jpg,11240,false_bridge,Soft-clDice,False,True,endpoint_miss
+test_img/11308-1.jpg,11308,continuity,Baseline,True,True,continuous
+test_img/11308-1.jpg,11308,continuity,Closing 3x3,True,True,continuous
+test_img/11308-1.jpg,11308,continuity,Soft-clDice,True,True,continuous
+test_img/IMG24-3.jpg,IMG24,continuity,Baseline,False,True,endpoint_miss
+test_img/IMG24-3.jpg,IMG24,continuity,Closing 3x3,False,True,endpoint_miss
+test_img/IMG24-3.jpg,IMG24,continuity,Soft-clDice,False,False,endpoint_miss
+test_img/IMG_6469-1.jpg,IMG_6469,continuity,Baseline,True,True,broken
+test_img/IMG_6469-1.jpg,IMG_6469,continuity,Closing 3x3,True,True,broken
+test_img/IMG_6469-1.jpg,IMG_6469,continuity,Soft-clDice,True,True,broken
+test_img/IMG_6522-1.jpg,IMG_6522,continuity,Baseline,True,True,continuous
+test_img/IMG_6522-1.jpg,IMG_6522,continuity,Closing 3x3,True,True,continuous
+test_img/IMG_6522-1.jpg,IMG_6522,continuity,Soft-clDice,True,True,continuous
+test_img/IMG_6537-5.jpg,IMG_6537,continuity,Baseline,True,True,continuous
+test_img/IMG_6537-5.jpg,IMG_6537,continuity,Closing 3x3,True,True,continuous
+test_img/IMG_6537-5.jpg,IMG_6537,continuity,Soft-clDice,True,True,continuous

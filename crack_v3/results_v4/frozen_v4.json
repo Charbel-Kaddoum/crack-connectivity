@@ -1,0 +1,127 @@
+{
+ "frozen_at": "2026-12-09 12:21:57",
+ "reference_fp_rate": 0.008266124352995575,
+ "rule": "Score the v4 runs (Dec 8 GPU chain) against the v2 and v3 models. Run from inside crack_v3.\n\n    python score_v4.py --data D --manifest M\n\nProtocol (same as v3, written down before scoring):\n  * Every v3-family arm is scored with 4-view averaging, pooled over its seeds.\n  * Its threshold is set on DeepCrack VALIDATION so that the mean validation FP rate equals the v2\n    Baseline's reference rate (from frozen_v3_before_pretrain.json). For the thin-target arm the FP\n    rate is measured against the thin centre-line tube it was trained on (otherwise \"FP\" would count\n    every pixel it rightly leaves out of a wide annotation).\n  * v2 methods keep their frozen thresholds/kernels.\n  * Thresholds are written to results_v4/frozen_v4.json before any test or fresh map is read.\n  * The DeepCrack test set and the fresh sets were seen before; these arms are post-hoc follow-ups.\n\n",
+ "methods": [
+  {
+   "name": "ResNet-34 U-Net",
+   "family": "v3",
+   "runs": [
+    "r34_s42",
+    "r34_s43",
+    "r34_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.149,
+   "kernel": 0,
+   "val_fp_rate": 0.008275017884594492,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "+ Skeleton Recall",
+   "family": "v3",
+   "runs": [
+    "r34_srec_s42",
+    "r34_srec_s43",
+    "r34_srec_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.3961,
+   "kernel": 0,
+   "val_fp_rate": 0.00825690020683908,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "+ Skeleton Recall + affinity",
+   "family": "v3",
+   "runs": [
+    "r34_srec_aff_s42",
+    "r34_srec_aff_s43",
+    "r34_srec_aff_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.4118,
+   "kernel": 0,
+   "val_fp_rate": 0.00824142744554431,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "+ Skeleton Recall, thin target",
+   "family": "v3",
+   "runs": [
+    "r34_thin_srec_s42",
+    "r34_thin_srec_s43",
+    "r34_thin_srec_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.349,
+   "kernel": 0,
+   "val_fp_rate": 0.00827979233143627,
+   "fp_reference": "thin tube"
+  },
+  {
+   "name": "+ CRACK500+CFD pretraining",
+   "family": "v3",
+   "runs": [
+    "ext_r34_s42",
+    "ext_r34_s43",
+    "ext_r34_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.149,
+   "kernel": 0,
+   "val_fp_rate": 0.008286391025375262,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "+ CFD-only pretraining",
+   "family": "v3",
+   "runs": [
+    "extcfd_r34_s42",
+    "extcfd_r34_s43",
+    "extcfd_r34_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.2039,
+   "kernel": 0,
+   "val_fp_rate": 0.008296408646469952,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Baseline U-Net",
+   "family": "v2",
+   "runs": [
+    "baseline_s42",
+    "baseline_s43",
+    "baseline_s44"
+   ],
+   "view": "",
+   "threshold": 0.65,
+   "kernel": 0
+  },
+  {
+   "name": "Baseline + closing 7x7",
+   "family": "v2",
+   "runs": [
+    "baseline_s42",
+    "baseline_s43",
+    "baseline_s44"
+   ],
+   "view": "",
+   "threshold": 0.71,
+   "kernel": 7
+  },
+  {
+   "name": "Baseline + soft-clDice",
+   "family": "v2",
+   "runs": [
+    "cldice_w0.5_s42",
+    "cldice_w0.5_s43",
+    "cldice_w0.5_s44"
+   ],
+   "view": "",
+   "threshold": 0.5,
+   "kernel": 0
+  }
+ ]
+}

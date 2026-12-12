@@ -1,0 +1,15 @@
+image,group,kind,ax,ay,bx,by,x0,y0,x1,y1,anchor_radius,eligible,reason
+test_img/11308-1.jpg,11308,continuity,111,268,213,265,91,245,234,289,3,True,Connected in crop
+test_img/11194.jpg,11194,continuity,143,165,242,178,123,145,263,199,3,True,Connected in crop
+test_img/11125-1.jpg,11125,continuity,133,64,128,142,108,44,154,163,3,True,Connected in crop
+test_img/IMG_6469-1.jpg,IMG_6469,continuity,27,75,92,112,7,55,113,133,3,True,Connected in crop
+test_img/11240-10.jpg,11240,continuity,161,275,250,276,141,255,271,297,3,True,Connected in crop
+test_img/11236-2.jpg,11236,continuity,388,65,382,151,362,45,409,172,3,True,Connected in crop
+test_img/11231-4.jpg,11231,continuity,128,306,212,307,108,286,233,328,3,True,Connected in crop
+test_img/11215-3.jpg,11215,continuity,374,322,469,239,354,219,490,343,3,True,Connected in crop
+test_img/IMG_6537-5.jpg,IMG_6537,continuity,193,213,172,299,152,193,214,320,3,True,Connected in crop
+test_img/11174.jpg,11174,continuity,190,99,194,208,170,79,215,229,3,True,Connected in crop
+test_img/IMG24-3.jpg,IMG24,continuity,154,64,236,54,134,34,257,85,3,True,Connected in crop
+test_img/IMG_6522-1.jpg,IMG_6522,continuity,194,248,247,234,174,214,268,269,3,True,Connected in crop
+test_img/11125-1.jpg,11125,false_bridge,86,70,132,70,66,50,153,91,3,True,Separate reference components
+test_img/11240-10.jpg,11240,false_bridge,416,251,400,305,380,231,437,326,3,True,Separate reference components

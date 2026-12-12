@@ -1,0 +1,24 @@
+{
+ "proposed_at_utc": "2026-12-11T18:14:11+00:00",
+ "args": {
+  "cmd": "propose",
+  "external": "ext\\index.json",
+  "sets": "['crkwh100', 'crackls315']",
+  "lsu": "True",
+  "sealed_index": "ext_sealed_v7\\index.json",
+  "out": "bridges",
+  "max_gap": "25.0",
+  "per_image": "4",
+  "radius": "3",
+  "margin": "20",
+  "length": "80",
+  "point_angle": "35.0",
+  "include_tip_tip": "False",
+  "seed": "2026",
+  "overwrite": "False",
+  "workers": "15"
+ },
+ "candidates": 723,
+ "continuity": 1291,
+ "rule": "reference masks only; no prediction read"
+}

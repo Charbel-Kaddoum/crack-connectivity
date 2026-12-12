@@ -1,0 +1,109 @@
+dataset,method,seed,bin,ref_pixels,recall
+deepcrack,v2 Baseline,42,thin (<=3 px),45383,0.7252275080977458
+deepcrack,v2 Baseline,42,medium (3-7 px),59785,0.9070168102366815
+deepcrack,v2 Baseline,42,wide (>7 px),91569,0.8195349954678985
+deepcrack,v2 Baseline,43,thin (<=3 px),45383,0.7362889187581253
+deepcrack,v2 Baseline,43,medium (3-7 px),59785,0.9295809985782387
+deepcrack,v2 Baseline,43,wide (>7 px),91569,0.8585656717884874
+deepcrack,v2 Baseline,44,thin (<=3 px),45383,0.7229138664257542
+deepcrack,v2 Baseline,44,medium (3-7 px),59785,0.910278497950991
+deepcrack,v2 Baseline,44,wide (>7 px),91569,0.7823499219168059
+deepcrack,v2 soft-clDice (matched FP),42,thin (<=3 px),45383,0.728731022629619
+deepcrack,v2 soft-clDice (matched FP),42,medium (3-7 px),59785,0.9093250815421928
+deepcrack,v2 soft-clDice (matched FP),42,wide (>7 px),91569,0.8513470716072034
+deepcrack,v2 soft-clDice (matched FP),43,thin (<=3 px),45383,0.7065861666262697
+deepcrack,v2 soft-clDice (matched FP),43,medium (3-7 px),59785,0.9062473864681776
+deepcrack,v2 soft-clDice (matched FP),43,wide (>7 px),91569,0.812687699985803
+deepcrack,v2 soft-clDice (matched FP),44,thin (<=3 px),45383,0.7233325253949717
+deepcrack,v2 soft-clDice (matched FP),44,medium (3-7 px),59785,0.9077360541941959
+deepcrack,v2 soft-clDice (matched FP),44,wide (>7 px),91569,0.8219375552861776
+deepcrack,v3 r34 4-view,42,thin (<=3 px),45383,0.8281515104774916
+deepcrack,v3 r34 4-view,42,medium (3-7 px),59785,0.963151292130133
+deepcrack,v3 r34 4-view,42,wide (>7 px),91569,0.9405803274033788
+deepcrack,v3 r34 4-view,43,thin (<=3 px),45383,0.8061829319348655
+deepcrack,v3 r34 4-view,43,medium (3-7 px),59785,0.9591034540436565
+deepcrack,v3 r34 4-view,43,wide (>7 px),91569,0.9384835479256081
+deepcrack,v3 r34 4-view,44,thin (<=3 px),45383,0.831831302470088
+deepcrack,v3 r34 4-view,44,medium (3-7 px),59785,0.9599063310194865
+deepcrack,v3 r34 4-view,44,wide (>7 px),91569,0.9414212233397765
+deepcrack,v3 ext_r34 4-view,42,thin (<=3 px),45383,0.8788973844831766
+deepcrack,v3 ext_r34 4-view,42,medium (3-7 px),59785,0.976147863176382
+deepcrack,v3 ext_r34 4-view,42,wide (>7 px),91569,0.9637650296497723
+deepcrack,v3 ext_r34 4-view,43,thin (<=3 px),45383,0.8149527356058436
+deepcrack,v3 ext_r34 4-view,43,medium (3-7 px),59785,0.9648072258927824
+deepcrack,v3 ext_r34 4-view,43,wide (>7 px),91569,0.9626729570051
+deepcrack,v3 ext_r34 4-view,44,thin (<=3 px),45383,0.8458233259149902
+deepcrack,v3 ext_r34 4-view,44,medium (3-7 px),59785,0.9654428368319813
+deepcrack,v3 ext_r34 4-view,44,wide (>7 px),91569,0.9656215531457153
+crkwh100,v2 Baseline,42,thin (<=3 px),93578,0.14820791211609566
+crkwh100,v2 Baseline,42,medium (3-7 px),0,nan
+crkwh100,v2 Baseline,42,wide (>7 px),0,nan
+crkwh100,v2 Baseline,43,thin (<=3 px),93578,0.21898309431704033
+crkwh100,v2 Baseline,43,medium (3-7 px),0,nan
+crkwh100,v2 Baseline,43,wide (>7 px),0,nan
+crkwh100,v2 Baseline,44,thin (<=3 px),93578,0.14602791254354655
+crkwh100,v2 Baseline,44,medium (3-7 px),0,nan
+crkwh100,v2 Baseline,44,wide (>7 px),0,nan
+crkwh100,v2 soft-clDice (matched FP),42,thin (<=3 px),93578,0.25058240184658787
+crkwh100,v2 soft-clDice (matched FP),42,medium (3-7 px),0,nan
+crkwh100,v2 soft-clDice (matched FP),42,wide (>7 px),0,nan
+crkwh100,v2 soft-clDice (matched FP),43,thin (<=3 px),93578,0.1814956506871273
+crkwh100,v2 soft-clDice (matched FP),43,medium (3-7 px),0,nan
+crkwh100,v2 soft-clDice (matched FP),43,wide (>7 px),0,nan
+crkwh100,v2 soft-clDice (matched FP),44,thin (<=3 px),93578,0.15694928295112098
+crkwh100,v2 soft-clDice (matched FP),44,medium (3-7 px),0,nan
+crkwh100,v2 soft-clDice (matched FP),44,wide (>7 px),0,nan
+crkwh100,v3 r34 4-view,42,thin (<=3 px),93578,0.5108572527730877
+crkwh100,v3 r34 4-view,42,medium (3-7 px),0,nan
+crkwh100,v3 r34 4-view,42,wide (>7 px),0,nan
+crkwh100,v3 r34 4-view,43,thin (<=3 px),93578,0.5134219581525572
+crkwh100,v3 r34 4-view,43,medium (3-7 px),0,nan
+crkwh100,v3 r34 4-view,43,wide (>7 px),0,nan
+crkwh100,v3 r34 4-view,44,thin (<=3 px),93578,0.5665113595075766
+crkwh100,v3 r34 4-view,44,medium (3-7 px),0,nan
+crkwh100,v3 r34 4-view,44,wide (>7 px),0,nan
+crkwh100,v3 ext_r34 4-view,42,thin (<=3 px),93578,0.5252196028981171
+crkwh100,v3 ext_r34 4-view,42,medium (3-7 px),0,nan
+crkwh100,v3 ext_r34 4-view,42,wide (>7 px),0,nan
+crkwh100,v3 ext_r34 4-view,43,thin (<=3 px),93578,0.45306589155570753
+crkwh100,v3 ext_r34 4-view,43,medium (3-7 px),0,nan
+crkwh100,v3 ext_r34 4-view,43,wide (>7 px),0,nan
+crkwh100,v3 ext_r34 4-view,44,thin (<=3 px),93578,0.4837568659300263
+crkwh100,v3 ext_r34 4-view,44,medium (3-7 px),0,nan
+crkwh100,v3 ext_r34 4-view,44,wide (>7 px),0,nan
+crackls315,v2 Baseline,42,thin (<=3 px),209201,0.0827577306035822
+crackls315,v2 Baseline,42,medium (3-7 px),0,nan
+crackls315,v2 Baseline,42,wide (>7 px),0,nan
+crackls315,v2 Baseline,43,thin (<=3 px),209201,0.10062571402622358
+crackls315,v2 Baseline,43,medium (3-7 px),0,nan
+crackls315,v2 Baseline,43,wide (>7 px),0,nan
+crackls315,v2 Baseline,44,thin (<=3 px),209201,0.06600350858743505
+crackls315,v2 Baseline,44,medium (3-7 px),0,nan
+crackls315,v2 Baseline,44,wide (>7 px),0,nan
+crackls315,v2 soft-clDice (matched FP),42,thin (<=3 px),209201,0.09768117743223025
+crackls315,v2 soft-clDice (matched FP),42,medium (3-7 px),0,nan
+crackls315,v2 soft-clDice (matched FP),42,wide (>7 px),0,nan
+crackls315,v2 soft-clDice (matched FP),43,thin (<=3 px),209201,0.10092207972237226
+crackls315,v2 soft-clDice (matched FP),43,medium (3-7 px),0,nan
+crackls315,v2 soft-clDice (matched FP),43,wide (>7 px),0,nan
+crackls315,v2 soft-clDice (matched FP),44,thin (<=3 px),209201,0.07881415480805541
+crackls315,v2 soft-clDice (matched FP),44,medium (3-7 px),0,nan
+crackls315,v2 soft-clDice (matched FP),44,wide (>7 px),0,nan
+crackls315,v3 r34 4-view,42,thin (<=3 px),209201,0.3456102026280945
+crackls315,v3 r34 4-view,42,medium (3-7 px),0,nan
+crackls315,v3 r34 4-view,42,wide (>7 px),0,nan
+crackls315,v3 r34 4-view,43,thin (<=3 px),209201,0.3286121959264057
+crackls315,v3 r34 4-view,43,medium (3-7 px),0,nan
+crackls315,v3 r34 4-view,43,wide (>7 px),0,nan
+crackls315,v3 r34 4-view,44,thin (<=3 px),209201,0.3839608797281084
+crackls315,v3 r34 4-view,44,medium (3-7 px),0,nan
+crackls315,v3 r34 4-view,44,wide (>7 px),0,nan
+crackls315,v3 ext_r34 4-view,42,thin (<=3 px),209201,0.3128378927442985
+crackls315,v3 ext_r34 4-view,42,medium (3-7 px),0,nan
+crackls315,v3 ext_r34 4-view,42,wide (>7 px),0,nan
+crackls315,v3 ext_r34 4-view,43,thin (<=3 px),209201,0.25183436025640416
+crackls315,v3 ext_r34 4-view,43,medium (3-7 px),0,nan
+crackls315,v3 ext_r34 4-view,43,wide (>7 px),0,nan
+crackls315,v3 ext_r34 4-view,44,thin (<=3 px),209201,0.33035692946018425
+crackls315,v3 ext_r34 4-view,44,medium (3-7 px),0,nan
+crackls315,v3 ext_r34 4-view,44,wide (>7 px),0,nan

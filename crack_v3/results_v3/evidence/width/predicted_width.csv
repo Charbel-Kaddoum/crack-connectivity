@@ -1,0 +1,37 @@
+dataset,method,seed,pred_width_median,ref_width_median
+deepcrack,v2 Baseline,42,6.211102550927978,7.0
+deepcrack,v2 Baseline,43,6.211102550927978,7.0
+deepcrack,v2 Baseline,44,5.324555320336759,7.0
+deepcrack,v2 soft-clDice (matched FP),42,6.211102550927978,7.0
+deepcrack,v2 soft-clDice (matched FP),43,6.211102550927978,7.0
+deepcrack,v2 soft-clDice (matched FP),44,7.0,7.0
+deepcrack,v3 r34 4-view,42,7.0,7.0
+deepcrack,v3 r34 4-view,43,7.0,7.0
+deepcrack,v3 r34 4-view,44,7.0,7.0
+deepcrack,v3 ext_r34 4-view,42,7.0,7.0
+deepcrack,v3 ext_r34 4-view,43,7.0,7.0
+deepcrack,v3 ext_r34 4-view,44,7.0,7.0
+crkwh100,v2 Baseline,42,3.0,1.0
+crkwh100,v2 Baseline,43,3.0,1.0
+crkwh100,v2 Baseline,44,1.8284271247461903,1.0
+crkwh100,v2 soft-clDice (matched FP),42,3.4721359549995796,1.0
+crkwh100,v2 soft-clDice (matched FP),43,3.0,1.0
+crkwh100,v2 soft-clDice (matched FP),44,3.0,1.0
+crkwh100,v3 r34 4-view,42,3.0,1.0
+crkwh100,v3 r34 4-view,43,3.0,1.0
+crkwh100,v3 r34 4-view,44,3.0,1.0
+crkwh100,v3 ext_r34 4-view,42,3.0,1.0
+crkwh100,v3 ext_r34 4-view,43,3.0,1.0
+crkwh100,v3 ext_r34 4-view,44,3.0,1.0
+crackls315,v2 Baseline,42,1.8284271247461903,1.0
+crackls315,v2 Baseline,43,1.8284271247461903,1.0
+crackls315,v2 Baseline,44,1.0,1.0
+crackls315,v2 soft-clDice (matched FP),42,3.0,1.0
+crackls315,v2 soft-clDice (matched FP),43,3.0,1.0
+crackls315,v2 soft-clDice (matched FP),44,3.0,1.0
+crackls315,v3 r34 4-view,42,3.0,1.0
+crackls315,v3 r34 4-view,43,1.8284271247461903,1.0
+crackls315,v3 r34 4-view,44,1.8284271247461903,1.0
+crackls315,v3 ext_r34 4-view,42,3.0,1.0
+crackls315,v3 ext_r34 4-view,43,3.0,1.0
+crackls315,v3 ext_r34 4-view,44,1.8284271247461903,1.0

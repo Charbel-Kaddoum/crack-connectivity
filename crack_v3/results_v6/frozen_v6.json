@@ -1,0 +1,197 @@
+{
+ "frozen_at": "2026-12-10 15:27:35",
+ "reference_fp_rate": 0.008266124352995575,
+ "rule": "Score the v6 runs on the DEVELOPMENT sets. Run from inside crack_v3 (needs score_v4.py, metrics_x.py).\n\n    python score_v6.py --data D --manifest M\n\nSame protocol as score_v4/score_v5: 4-view maps, pooled over seeds, threshold matched on DeepCrack\nVALIDATION to the v2 Baseline FP rate and frozen in results_v6/frozen_v6.json before any test or\ntransfer-dev map is read. Ensembles (ens_*, blend_*) are one \"seed\" each and get their own matched\nthreshold from their own ensembled validation maps.\n\nFrom v6 on, DeepCrack test, CRKWH100 and CrackLS315 are DEVELOPMENT sets (they have steered the\nproject since v4). The untouched test is the sealed set in ext_sealed/, scored once by score_sealed.py.\n\n",
+ "methods": [
+  {
+   "name": "ResNet-34 U-Net",
+   "family": "v3",
+   "runs": [
+    "r34_s42",
+    "r34_s43",
+    "r34_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.149,
+   "kernel": 0,
+   "val_fp_rate": 0.008275017884594492,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + DG augmentation",
+   "family": "v3",
+   "runs": [
+    "r34_dg_s42",
+    "r34_dg_s43",
+    "r34_dg_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.2235,
+   "kernel": 0,
+   "val_fp_rate": 0.008293962098743857,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + Skeleton Recall 1.0",
+   "family": "v3",
+   "runs": [
+    "r34_srec_s42",
+    "r34_srec_s43",
+    "r34_srec_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.3961,
+   "kernel": 0,
+   "val_fp_rate": 0.00825690020683908,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble R34 (3 seeds)",
+   "family": "v3",
+   "runs": [
+    "ens_r34_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.1686,
+   "kernel": 0,
+   "val_fp_rate": 0.00838286435327726,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble R34 + DG (3 seeds)",
+   "family": "v3",
+   "runs": [
+    "ens_r34_dg_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.2392,
+   "kernel": 0,
+   "val_fp_rate": 0.008297764166156033,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Blend alpha 0.75 (R34 weight)",
+   "family": "v3",
+   "runs": [
+    "blend_a075_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.1922,
+   "kernel": 0,
+   "val_fp_rate": 0.008251544251006274,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Blend alpha 0.50",
+   "family": "v3",
+   "runs": [
+    "blend_a050_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.2118,
+   "kernel": 0,
+   "val_fp_rate": 0.008264934140588286,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Blend alpha 0.25",
+   "family": "v3",
+   "runs": [
+    "blend_a025_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.2275,
+   "kernel": 0,
+   "val_fp_rate": 0.008248965457457147,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + hard sampling",
+   "family": "v3",
+   "runs": [
+    "r34_hard_s42",
+    "r34_hard_s43",
+    "r34_hard_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.2353,
+   "kernel": 0,
+   "val_fp_rate": 0.008226053868616816,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "R34 + Skeleton Recall 0.25",
+   "family": "v3",
+   "runs": [
+    "r34_srec025_s42",
+    "r34_srec025_s43",
+    "r34_srec025_s44"
+   ],
+   "view": "_tta",
+   "threshold": 0.2157,
+   "kernel": 0,
+   "val_fp_rate": 0.008265925984261029,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble R34 + hard (3 seeds)",
+   "family": "v3",
+   "runs": [
+    "ens_r34_hard_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.2471,
+   "kernel": 0,
+   "val_fp_rate": 0.008233195143060555,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Ensemble R34 + SRec 0.25 (3 seeds)",
+   "family": "v3",
+   "runs": [
+    "ens_r34_srec025_s0"
+   ],
+   "view": "_tta",
+   "threshold": 0.2275,
+   "kernel": 0,
+   "val_fp_rate": 0.008231509008816895,
+   "fp_reference": "full mask"
+  },
+  {
+   "name": "Baseline U-Net",
+   "family": "v2",
+   "runs": [
+    "baseline_s42",
+    "baseline_s43",
+    "baseline_s44"
+   ],
+   "view": "",
+   "threshold": 0.65,
+   "kernel": 0
+  },
+  {
+   "name": "Baseline + closing 7x7",
+   "family": "v2",
+   "runs": [
+    "baseline_s42",
+    "baseline_s43",
+    "baseline_s44"
+   ],
+   "view": "",
+   "threshold": 0.71,
+   "kernel": 7
+  },
+  {
+   "name": "Baseline + soft-clDice",
+   "family": "v2",
+   "runs": [
+    "cldice_w0.5_s42",
+    "cldice_w0.5_s43",
+    "cldice_w0.5_s44"
+   ],
+   "view": "",
+   "threshold": 0.5,
+   "kernel": 0
+  }
+ ]
+}

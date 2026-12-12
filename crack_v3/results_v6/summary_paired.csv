@@ -1,0 +1,65 @@
+comparison,dataset,metric,diff,ci_low,ci_high,significant
+Ensemble R34 (3 seeds) vs ResNet-34 U-Net,DeepCrack test,dice,0.5618076732308863,0.33441286035525924,0.7761074815421843,True
+Ensemble R34 (3 seeds) vs ResNet-34 U-Net,DeepCrack test,cldice,0.5454143036489058,0.32952415614193514,0.7780201445989215,True
+Ensemble R34 (3 seeds) vs ResNet-34 U-Net,DeepCrack test,tolf1,0.5020346700791395,0.25030274924634993,0.759244621151676,True
+Ensemble R34 (3 seeds) vs ResNet-34 U-Net,DeepCrack test,merges_tip,0.001406469760900142,-0.00865857233044733,0.01178488424063645,False
+Ensemble R34 (3 seeds) vs ResNet-34 U-Net,crkwh100,tolf1,1.1835661690466495,0.6607026439299657,1.7662534250142636,True
+Ensemble R34 (3 seeds) vs ResNet-34 U-Net,crkwh100,skel_tolf1,1.106464861163481,0.5961015991859142,1.6783290280157455,True
+Ensemble R34 (3 seeds) vs ResNet-34 U-Net,crackls315,tolf1,0.7657386451545334,0.4940953523153946,1.0555922861666478,True
+Ensemble R34 (3 seeds) vs ResNet-34 U-Net,crackls315,skel_tolf1,0.7950516042342264,0.5244985684876671,1.0844493742351433,True
+Ensemble R34 + DG (3 seeds) vs R34 + DG augmentation,DeepCrack test,dice,0.4220227484645118,0.1733162652603648,0.7173517760844274,True
+Ensemble R34 + DG (3 seeds) vs R34 + DG augmentation,DeepCrack test,cldice,0.41211631110843283,0.20383212144008578,0.6597715982600274,True
+Ensemble R34 + DG (3 seeds) vs R34 + DG augmentation,DeepCrack test,tolf1,0.34006220512817287,0.08998590392519504,0.6513289854134667,True
+Ensemble R34 + DG (3 seeds) vs R34 + DG augmentation,DeepCrack test,merges_tip,0.015471167369901548,0.0071530758226037204,0.025210642025734593,True
+Ensemble R34 + DG (3 seeds) vs R34 + DG augmentation,crkwh100,tolf1,2.047160838773024,1.1841611537455978,3.02167344462961,True
+Ensemble R34 + DG (3 seeds) vs R34 + DG augmentation,crkwh100,skel_tolf1,2.100053287212689,1.2248351474070105,3.0772786842889,True
+Ensemble R34 + DG (3 seeds) vs R34 + DG augmentation,crackls315,tolf1,2.0365127530966247,1.5372226840388696,2.593583035022769,True
+Ensemble R34 + DG (3 seeds) vs R34 + DG augmentation,crackls315,skel_tolf1,2.095881929188878,1.5854433798576955,2.654472979419517,True
+Blend alpha 0.50 vs Ensemble R34 (3 seeds),DeepCrack test,dice,1.4601411323330893,0.4439844586508832,3.0294594467438563,True
+Blend alpha 0.50 vs Ensemble R34 (3 seeds),DeepCrack test,cldice,1.0785683498459184,0.2587791085572534,2.3344304099110214,True
+Blend alpha 0.50 vs Ensemble R34 (3 seeds),DeepCrack test,tolf1,1.1738850181786273,0.22497614233292115,2.6410793214086232,True
+Blend alpha 0.50 vs Ensemble R34 (3 seeds),DeepCrack test,merges_tip,0.004219409282700422,0.0,0.011904761904761904,False
+Blend alpha 0.50 vs Ensemble R34 (3 seeds),crkwh100,tolf1,0.8409388348051903,0.05258233765196793,1.6870104499739251,True
+Blend alpha 0.50 vs Ensemble R34 (3 seeds),crkwh100,skel_tolf1,1.2721445005940095,0.5023838075091266,2.100713179952722,True
+Blend alpha 0.50 vs Ensemble R34 (3 seeds),crackls315,tolf1,-2.5142402359779066,-3.0674013738595804,-2.0088575831530693,True
+Blend alpha 0.50 vs Ensemble R34 (3 seeds),crackls315,skel_tolf1,-2.143696778852324,-2.7180136432810196,-1.6190222863867623,True
+R34 + hard sampling vs ResNet-34 U-Net,DeepCrack test,dice,-0.04917657362228362,-1.0672934523729825,0.8111535829749476,False
+R34 + hard sampling vs ResNet-34 U-Net,DeepCrack test,cldice,-0.13286443965847813,-1.289114260867677,0.7567343226708464,False
+R34 + hard sampling vs ResNet-34 U-Net,DeepCrack test,tolf1,-0.346791090134866,-1.542469446223375,0.5682501799638477,False
+R34 + hard sampling vs ResNet-34 U-Net,DeepCrack test,merges_tip,0.011251758087201122,-0.008969619844059303,0.032885825536547994,False
+R34 + hard sampling vs ResNet-34 U-Net,crkwh100,tolf1,-2.2540868971341843,-3.4513768333595105,-1.1620706728626886,True
+R34 + hard sampling vs ResNet-34 U-Net,crkwh100,skel_tolf1,-2.131087942197854,-3.34041042128012,-1.0304030923798913,True
+R34 + hard sampling vs ResNet-34 U-Net,crackls315,tolf1,-2.1652968801598518,-2.761193096808197,-1.5923713814011178,True
+R34 + hard sampling vs ResNet-34 U-Net,crackls315,skel_tolf1,-2.0916609299302147,-2.6615184605456386,-1.541430890165717,True
+R34 + Skeleton Recall 0.25 vs ResNet-34 U-Net,DeepCrack test,dice,0.7649738363002301,-0.03072664720842521,1.7485624380529934,False
+R34 + Skeleton Recall 0.25 vs ResNet-34 U-Net,DeepCrack test,cldice,0.6744266642392762,-0.01703268219002472,1.5761724220452338,False
+R34 + Skeleton Recall 0.25 vs ResNet-34 U-Net,DeepCrack test,tolf1,0.610889398793866,-0.17755945683088684,1.5953658653804674,False
+R34 + Skeleton Recall 0.25 vs ResNet-34 U-Net,DeepCrack test,merges_tip,0.02109704641350211,0.005625288089919514,0.0391239474634582,True
+R34 + Skeleton Recall 0.25 vs ResNet-34 U-Net,crkwh100,tolf1,-2.7609649419227105,-4.143880115658232,-1.46770386385969,True
+R34 + Skeleton Recall 0.25 vs ResNet-34 U-Net,crkwh100,skel_tolf1,-2.3299078835602853,-3.7658442382831043,-0.9746908749148747,True
+R34 + Skeleton Recall 0.25 vs ResNet-34 U-Net,crackls315,tolf1,-0.8363897678408909,-1.6016412621034064,-0.06366879294000985,True
+R34 + Skeleton Recall 0.25 vs ResNet-34 U-Net,crackls315,skel_tolf1,-0.5329623044558138,-1.2932273902404223,0.23630735696613445,False
+R34 + Skeleton Recall 0.25 vs R34 + Skeleton Recall 1.0,DeepCrack test,dice,0.14598361326296727,-0.5099619611076543,0.8283126042289014,False
+R34 + Skeleton Recall 0.25 vs R34 + Skeleton Recall 1.0,DeepCrack test,cldice,-0.2340569780888408,-0.808562813678954,0.3124609842675994,False
+R34 + Skeleton Recall 0.25 vs R34 + Skeleton Recall 1.0,DeepCrack test,tolf1,-0.0397245869320916,-0.6416017860156111,0.5406572234607018,False
+R34 + Skeleton Recall 0.25 vs R34 + Skeleton Recall 1.0,DeepCrack test,merges_tip,-0.023909985935302393,-0.0429698000672043,-0.0049255046846324825,True
+R34 + Skeleton Recall 0.25 vs R34 + Skeleton Recall 1.0,crkwh100,tolf1,-2.185762240478976,-3.1801209329475757,-1.2642394738163545,True
+R34 + Skeleton Recall 0.25 vs R34 + Skeleton Recall 1.0,crkwh100,skel_tolf1,-3.019266658797701,-3.9305994176683576,-2.162428781588683,True
+R34 + Skeleton Recall 0.25 vs R34 + Skeleton Recall 1.0,crackls315,tolf1,1.1359859748299388,0.6969126124519498,1.578890562449545,True
+R34 + Skeleton Recall 0.25 vs R34 + Skeleton Recall 1.0,crackls315,skel_tolf1,1.1553066320226764,0.7188909077001041,1.5932868886910825,True
+Ensemble R34 + hard (3 seeds) vs Ensemble R34 (3 seeds),DeepCrack test,dice,0.7598211738371629,-0.0052716552157033286,1.7272112754247244,False
+Ensemble R34 + hard (3 seeds) vs Ensemble R34 (3 seeds),DeepCrack test,cldice,0.6405801625433137,-0.009344046572952408,1.3923304372009744,False
+Ensemble R34 + hard (3 seeds) vs Ensemble R34 (3 seeds),DeepCrack test,tolf1,0.422251817129641,-0.24577220637659336,1.2157965463825091,False
+Ensemble R34 + hard (3 seeds) vs Ensemble R34 (3 seeds),DeepCrack test,merges_tip,0.004219409282700422,-0.016950955643707175,0.028,False
+Ensemble R34 + hard (3 seeds) vs Ensemble R34 (3 seeds),crkwh100,tolf1,-2.0783481230822343,-3.361088679407956,-1.0439539209363908,True
+Ensemble R34 + hard (3 seeds) vs Ensemble R34 (3 seeds),crkwh100,skel_tolf1,-1.9389586719304963,-3.2422854426309526,-0.8977425900090233,True
+Ensemble R34 + hard (3 seeds) vs Ensemble R34 (3 seeds),crackls315,tolf1,-1.9325220281988311,-2.6360694414213817,-1.2631643799364654,True
+Ensemble R34 + hard (3 seeds) vs Ensemble R34 (3 seeds),crackls315,skel_tolf1,-1.848955692759108,-2.519851676571936,-1.2071061597682722,True
+Ensemble R34 + SRec 0.25 (3 seeds) vs Ensemble R34 (3 seeds),DeepCrack test,dice,0.6767674541223655,-0.1526100563758779,1.7070309783545408,False
+Ensemble R34 + SRec 0.25 (3 seeds) vs Ensemble R34 (3 seeds),DeepCrack test,cldice,0.6639075764804818,-0.08334161142460816,1.601719788198529,False
+Ensemble R34 + SRec 0.25 (3 seeds) vs Ensemble R34 (3 seeds),DeepCrack test,tolf1,0.525402513479258,-0.2700247004370686,1.527224483368732,False
+Ensemble R34 + SRec 0.25 (3 seeds) vs Ensemble R34 (3 seeds),DeepCrack test,merges_tip,0.016877637130801686,-0.004347826086956522,0.041671025104602445,False
+Ensemble R34 + SRec 0.25 (3 seeds) vs Ensemble R34 (3 seeds),crkwh100,tolf1,-3.0525289495266463,-4.3993346772391915,-1.8452371756532275,True
+Ensemble R34 + SRec 0.25 (3 seeds) vs Ensemble R34 (3 seeds),crkwh100,skel_tolf1,-2.568177650679687,-3.924444114549372,-1.3389403202783354,True
+Ensemble R34 + SRec 0.25 (3 seeds) vs Ensemble R34 (3 seeds),crackls315,tolf1,-1.3027937171051662,-2.1256408827124367,-0.5123865905659765,True
+Ensemble R34 + SRec 0.25 (3 seeds) vs Ensemble R34 (3 seeds),crackls315,skel_tolf1,-0.9809242286194484,-1.7984786838455593,-0.19399812551072138,True

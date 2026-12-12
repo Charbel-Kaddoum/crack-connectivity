@@ -1,0 +1,4 @@
+row,image,why,dice_v2,dice_v3,merges_v2,merges_v3,tolf1_v2,tolf1_v3,frag_v2,frag_v3
+a,crkwh100__1034.png,largest tolerance-F1 gain,0.0113,0.507,0,0,0.0231,0.969,0,1
+b,crkwh100__1045.png,median tolerance-F1 gain,0.1289,0.3497,0,0,0.272,0.7431,2,2
+c,crkwh100__1062.png,largest increase in split cracks,0.0412,0.3228,0,0,0.0557,0.5395,2,9

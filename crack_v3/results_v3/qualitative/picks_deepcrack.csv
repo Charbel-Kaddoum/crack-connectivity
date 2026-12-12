@@ -1,0 +1,4 @@
+row,image,why,dice_v2,dice_v3,merges_v2,merges_v3,repaired,newly_broken
+a,IMG_6469-1.jpg,most paths repaired by v3,0.333,0.8474,0,0,1,0
+b,11125-3.jpg,largest increase in false merges,0.7377,0.826,0,2,1,0
+c,IMG_6536-1.jpg,largest Dice drop,0.8563,0.4212,2,2,0,0

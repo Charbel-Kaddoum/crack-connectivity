@@ -1,0 +1,81 @@
+{
+  "frozen_at_utc": "2026-12-04T21:06:10+00:00",
+  "manifest_sha256": "65f57e0ef1b7a9dfcc42582031f2f9b51b057ec668b01d38a0b0420eb38f6574",
+  "chosen_soft_weight": 0.5,
+  "soft_arm": "cldice_w0.5",
+  "seeds": {
+    "baseline": [
+      42,
+      43,
+      44
+    ],
+    "cldice_w0.1": [
+      42
+    ],
+    "cldice_w0.2": [
+      42
+    ],
+    "cldice_w0.5": [
+      42,
+      43,
+      44
+    ]
+  },
+  "reference_fp_rate": 0.008266124352995575,
+  "methods": [
+    {
+      "name": "Baseline",
+      "arm": "baseline",
+      "threshold": 0.65,
+      "kernel": 0,
+      "rule": "best validation Dice"
+    },
+    {
+      "name": "Closing 3x3 (matched FP)",
+      "arm": "baseline",
+      "threshold": 0.66,
+      "kernel": 3,
+      "rule": "validation FP rate matched to baseline",
+      "val_fp_rate": 0.008267678241416205
+    },
+    {
+      "name": "Closing 5x5 (matched FP)",
+      "arm": "baseline",
+      "threshold": 0.69,
+      "kernel": 5,
+      "rule": "validation FP rate matched to baseline",
+      "val_fp_rate": 0.008273265627439316
+    },
+    {
+      "name": "Closing 7x7 (matched FP)",
+      "arm": "baseline",
+      "threshold": 0.71,
+      "kernel": 7,
+      "rule": "validation FP rate matched to baseline",
+      "val_fp_rate": 0.008263942296915546
+    },
+    {
+      "name": "Closing 3x3 (same threshold)",
+      "arm": "baseline",
+      "threshold": 0.65,
+      "kernel": 3,
+      "rule": "November protocol: baseline threshold, then closing"
+    },
+    {
+      "name": "soft-clDice (matched FP)",
+      "arm": "cldice_w0.5",
+      "threshold": 0.5,
+      "kernel": 0,
+      "rule": "validation FP rate matched to baseline",
+      "val_fp_rate": 0.008244303792195262
+    },
+    {
+      "name": "soft-clDice (own threshold)",
+      "arm": "cldice_w0.5",
+      "threshold": 0.6,
+      "kernel": 0,
+      "rule": "best validation Dice"
+    }
+  ],
+  "note": "All choices made on validation. The test set had not been predicted."
+}

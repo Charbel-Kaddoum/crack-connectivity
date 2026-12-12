@@ -1,0 +1,67 @@
+{
+ "scored_at": "2026-12-11 21:19:48",
+ "sites_sha256": "10bc6b10a0c0ebcd297c3a106615b169562429baf7d7140bc84956ff5439fca4",
+ "rules": {
+  "piece": "CENTRE-LINE rule (main): inside the 120 x 120 px window of the review sheets, each reference crack piece is reduced to its centre-line; the piece counts as FOUND if at least 50% of its centre-line (in the window, or within 25 px of its anchor, the part next to the gap) has prediction within (local annotation half-width + 2 px), i.e. the model drew that crack inside its annotation, give or take 2 px. Works for thin (CRKWH100, CrackLS315) and wide (LSU) annotations alike. A pair is JOINED (false bridge) if one 8-connected predicted component in the window comes within 2 px of both pieces. Continuity sites: anchor disks widened to the annotation half-width + 2 px.",
+  "strict": "STRICT CENTRE-LINE rule (sensitivity check): as the centre-line rule but WITHOUT the 25 px clause, so a crack counts as found only if at least 50% of its whole centre-line in the 120 px window is drawn (within annotation half-width + 2 px). Continuity sites as in the centre-line rule.",
+  "anchor": "ANCHOR rule (first version): a piece counts as found only if the prediction touches a 3-px disk at its anchor point; joined = a predicted path links the two disks inside the small site crop. Too strict when the prediction stops a few px short of the annotated tip, so it undercounts found pairs."
+ },
+ "models": [
+  {
+   "label": "v2 Baseline U-Net",
+   "threshold": 0.65,
+   "kernel": 0,
+   "source": "results_v7\\frozen_v7.json",
+   "lsu": "v2 maps (predict_v2_bridges.py)"
+  },
+  {
+   "label": "v2 Baseline + closing 7x7",
+   "threshold": 0.71,
+   "kernel": 7,
+   "source": "results_v7\\frozen_v7.json",
+   "lsu": "v2 maps (predict_v2_bridges.py)"
+  },
+  {
+   "label": "v2 Baseline + soft-clDice",
+   "threshold": 0.5,
+   "kernel": 0,
+   "source": "results_v7\\frozen_v7.json",
+   "lsu": "v2 maps (predict_v2_bridges.py)"
+  },
+  {
+   "label": "ResNet-34 U-Net",
+   "threshold": 0.149,
+   "kernel": 0,
+   "source": "results_v7\\frozen_v7.json",
+   "lsu": "LSU maps from results_sealed_v7 (read only)"
+  },
+  {
+   "label": "R34 + Skeleton Recall",
+   "threshold": 0.3961,
+   "kernel": 0,
+   "source": "results_v6\\frozen_v6.json",
+   "lsu": "LSU maps from predict_missing_bridges.py"
+  },
+  {
+   "label": "Ensemble R34 (v6 pick)",
+   "threshold": 0.1686,
+   "kernel": 0,
+   "source": "results_v7\\frozen_v7.json",
+   "lsu": "LSU maps from results_sealed_v7 (read only)"
+  },
+  {
+   "label": "Ensemble mix + AdaBN (v7 pick)",
+   "threshold": 0.2745,
+   "kernel": 0,
+   "source": "results_v7\\frozen_v7.json",
+   "lsu": "LSU maps from results_sealed_v7 (read only)"
+  },
+  {
+   "label": "R34 + DINOv2",
+   "threshold": 0.0941,
+   "kernel": 0,
+   "source": "results_v7\\frozen_v7.json",
+   "lsu": "LSU maps from predict_missing_bridges.py"
+  }
+ ]
+}

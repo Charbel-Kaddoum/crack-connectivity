@@ -1,0 +1,4 @@
+image_a,image_b,visual_decision,evidence
+train_img/11184-1.jpg,train_img/11121.jpg,no visible match,Different crack layouts; no matching surface landmarks.
+train_img/11158.jpg,test_img/11216.jpg,same scene,"Matching central junction, small loop, and lower-left chipped patch."
+train_img/11152.jpg,test_img/11240-12.jpg,no visible match,No corresponding crack junction or surface landmarks visible.

@@ -1,0 +1,33 @@
+# Data and anything derived from it (licences forbid redistribution; sealed sets stay private)
+Data Collection and Preprocessing/
+**/dataset/
+**/ext_fresh*/
+**/ext_sealed*/
+**/results_sealed*/
+**/bridges/maps*/
+**/review_sheets/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+# Model weights and probability maps (large)
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+**/runs/
+**/runs_v3/
+# Python / Jupyter clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+wandb/
+# Archives and OS files
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini

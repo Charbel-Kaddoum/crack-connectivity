@@ -1,0 +1,49 @@
+comparison,dataset,metric,diff,ci_low,ci_high,significant
++ Skeleton Recall vs ResNet-34 U-Net,DeepCrack test,dice,0.6189902230372628,-0.43754675507264823,1.8662835083842162,False
++ Skeleton Recall vs ResNet-34 U-Net,DeepCrack test,cldice,0.908483642328117,-0.050987495844456006,2.1857223259388654,False
++ Skeleton Recall vs ResNet-34 U-Net,DeepCrack test,tolf1,0.6506139857259575,-0.2918289490898568,1.8320364473039934,False
++ Skeleton Recall vs ResNet-34 U-Net,DeepCrack test,merges_tip,0.0450070323488045,0.017060214856863824,0.07701213282247764,True
++ Skeleton Recall vs ResNet-34 U-Net,crkwh100,tolf1,-0.5752027014437346,-1.678293567461416,0.5216203568101448,False
++ Skeleton Recall vs ResNet-34 U-Net,crkwh100,skel_tolf1,0.6893587752374164,-0.492497076623181,1.851113206114277,False
++ Skeleton Recall vs ResNet-34 U-Net,crackls315,tolf1,-1.9723757426708297,-2.6704516426942235,-1.2946364585140082,True
++ Skeleton Recall vs ResNet-34 U-Net,crackls315,skel_tolf1,-1.6882689364784902,-2.3994367924965103,-0.9977052233838991,True
++ Skeleton Recall + affinity vs + Skeleton Recall,DeepCrack test,dice,0.19394263618004146,-0.5257736092380798,0.8340120600946372,False
++ Skeleton Recall + affinity vs + Skeleton Recall,DeepCrack test,cldice,0.003889581206515262,-0.6591172319204274,0.5843630645848723,False
++ Skeleton Recall + affinity vs + Skeleton Recall,DeepCrack test,tolf1,0.0635789663992947,-0.6151178002963371,0.660944495978025,False
++ Skeleton Recall + affinity vs + Skeleton Recall,DeepCrack test,merges_tip,-0.0014064697609001407,-0.012578616352201257,0.011111111111111112,False
++ Skeleton Recall + affinity vs + Skeleton Recall,crkwh100,tolf1,-1.38543626055343,-2.3419923683851542,-0.5407143066142764,True
++ Skeleton Recall + affinity vs + Skeleton Recall,crkwh100,skel_tolf1,-1.74902023307049,-2.63360069947662,-0.9614631919016938,True
++ Skeleton Recall + affinity vs + Skeleton Recall,crackls315,tolf1,-2.569564704587605,-3.3243929754579145,-1.8764363329387646,True
++ Skeleton Recall + affinity vs + Skeleton Recall,crackls315,skel_tolf1,-2.3510541422618783,-3.091189365908779,-1.6628166234567623,True
+"+ Skeleton Recall, thin target vs + Skeleton Recall",DeepCrack test,dice,-14.797380498401422,-18.94168704605111,-11.03243695697011,True
+"+ Skeleton Recall, thin target vs + Skeleton Recall",DeepCrack test,cldice,-2.3006972167362645,-4.005968715009723,-0.8750234483103442,True
+"+ Skeleton Recall, thin target vs + Skeleton Recall",DeepCrack test,tolf1,-8.739542959076081,-12.331687629562527,-5.61459485543546,True
+"+ Skeleton Recall, thin target vs + Skeleton Recall",DeepCrack test,merges_tip,-0.019690576652601967,-0.04125488236897084,-0.003086182336182339,True
+"+ Skeleton Recall, thin target vs + Skeleton Recall",crkwh100,tolf1,-2.565278337153162,-3.744678307486486,-1.460886688610689,True
+"+ Skeleton Recall, thin target vs + Skeleton Recall",crkwh100,skel_tolf1,-3.2897706678227627,-4.406203261953473,-2.23958476403364,True
+"+ Skeleton Recall, thin target vs + Skeleton Recall",crackls315,tolf1,-2.8153259747565267,-3.5402621752003114,-2.152204371458599,True
+"+ Skeleton Recall, thin target vs + Skeleton Recall",crackls315,skel_tolf1,-2.9445431016720627,-3.6444684418033124,-2.3007412903085562,True
++ CFD-only pretraining vs ResNet-34 U-Net,DeepCrack test,dice,-0.679690668181592,-1.559878326374137,0.1346482548884113,False
++ CFD-only pretraining vs ResNet-34 U-Net,DeepCrack test,cldice,-0.7309166851720823,-1.680435373743135,0.07270624859860694,False
++ CFD-only pretraining vs ResNet-34 U-Net,DeepCrack test,tolf1,-0.6133608920276035,-1.5090989244238824,0.20083975967861148,False
++ CFD-only pretraining vs ResNet-34 U-Net,DeepCrack test,merges_tip,0.016877637130801686,-0.002861538651275221,0.0377563081512945,False
++ CFD-only pretraining vs ResNet-34 U-Net,crkwh100,tolf1,-4.837850065211314,-6.5578192926218195,-3.058862647121227,True
++ CFD-only pretraining vs ResNet-34 U-Net,crkwh100,skel_tolf1,-4.643568172764152,-6.4226690910987205,-2.8247057674832887,True
++ CFD-only pretraining vs ResNet-34 U-Net,crackls315,tolf1,-3.808514699219205,-4.807542890132001,-2.8549634912389803,True
++ CFD-only pretraining vs ResNet-34 U-Net,crackls315,skel_tolf1,-3.8457552654874054,-4.810058308220924,-2.9235171634564656,True
++ CFD-only pretraining vs + CRACK500+CFD pretraining,DeepCrack test,dice,-2.3282615011121157,-4.157800172328842,-0.7755066904103982,True
++ CFD-only pretraining vs + CRACK500+CFD pretraining,DeepCrack test,cldice,-2.1505753227779514,-3.96928705115051,-0.6881885938292325,True
++ CFD-only pretraining vs + CRACK500+CFD pretraining,DeepCrack test,tolf1,-2.1885680257427547,-4.029460823166205,-0.7066970838248325,True
++ CFD-only pretraining vs + CRACK500+CFD pretraining,DeepCrack test,merges_tip,0.00421940928270042,-0.029361157395783398,0.032592995169082116,False
++ CFD-only pretraining vs + CRACK500+CFD pretraining,crkwh100,tolf1,0.11708913301461443,-2.077552585270215,2.506560550976335,False
++ CFD-only pretraining vs + CRACK500+CFD pretraining,crkwh100,skel_tolf1,0.503126210110522,-1.8237166059500864,3.052389593007467,False
++ CFD-only pretraining vs + CRACK500+CFD pretraining,crackls315,tolf1,2.822229896844239,1.8519315318535317,3.8251531278452062,True
++ CFD-only pretraining vs + CRACK500+CFD pretraining,crackls315,skel_tolf1,2.9675588241036897,2.0231087694236747,3.9392091009225583,True
+ResNet-34 U-Net vs Baseline U-Net,DeepCrack test,dice,8.779399300617309,4.898900627718181,12.993835206684624,True
+ResNet-34 U-Net vs Baseline U-Net,DeepCrack test,cldice,9.983185898145452,6.6104471050335505,13.970148929610922,True
+ResNet-34 U-Net vs Baseline U-Net,DeepCrack test,tolf1,8.13472765967328,4.478147542043338,12.31560196126377,True
+ResNet-34 U-Net vs Baseline U-Net,DeepCrack test,merges_tip,0.053445850914205346,0.015624238547758289,0.09704778939644099,True
+ResNet-34 U-Net vs Baseline U-Net,crkwh100,tolf1,44.628990140832904,39.54265412662488,49.8429958097335,True
+ResNet-34 U-Net vs Baseline U-Net,crkwh100,skel_tolf1,44.597943805159254,39.555895322834445,49.776483261481665,True
+ResNet-34 U-Net vs Baseline U-Net,crackls315,tolf1,29.443554396960273,26.517164107135756,32.48464329531928,True
+ResNet-34 U-Net vs Baseline U-Net,crackls315,skel_tolf1,29.99786707234516,26.993612595000613,33.121860241915584,True
